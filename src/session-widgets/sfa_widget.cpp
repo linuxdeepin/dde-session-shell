@@ -1455,6 +1455,33 @@ void SFAWidget::initChooseAuthButtonBox(const AuthFlags authFlags)
     m_chooseAuthButtonBox->setVisible(showAuthButtonBox());
 }
 
+/**
+ * @brief 当前选中的生物认证因子是否正在验证
+ * @return 验证中、等待输入或已启动验证时返回 true
+ */
+bool SFAWidget::authVerificationInProgress() const
+{
+    const AuthModule *module = nullptr;
+    switch (m_currentAuthType) {
+    case AT_Fingerprint:
+        module = m_fingerprintAuth;
+        break;
+    case AT_Face:
+        module = m_faceAuth;
+        break;
+    case AT_Iris:
+        module = m_irisAuth;
+        break;
+    default:
+        return false;
+    }
+    if (!module)
+        return false;
+
+    const AuthCommon::AuthState state = module->authState();
+    return state == AS_Verify || state == AS_Prompt || state == AS_Started;
+}
+
 void SFAWidget::chooseAuthType(const AuthFlags authFlags)
 {
     if (m_authButtons.isEmpty())
@@ -1538,6 +1565,12 @@ void SFAWidget::chooseAuthType(const AuthFlags authFlags)
 
     qCInfo(DDE_SHELL) << "Change auth type:" << m_currentAuthType;
     if (m_chooseAuthButtonBox->checkedId() == m_currentAuthType) {
+        // FactorsInfo 原地刷新会再次走到这里：若该因子正在验证，
+        // 重发 Start 会打断本轮验证，保持当前状态。
+        if (authVerificationInProgress()) {
+            qCInfo(DDE_SHELL) << "Skip re-start authentication, auth in progress. type:" << m_currentAuthType;
+            return;
+        }
         emit m_chooseAuthButtonBox->button(m_currentAuthType)->toggled(true);
     } else {
         m_chooseAuthButtonBox->button(m_currentAuthType)->setChecked(true);
