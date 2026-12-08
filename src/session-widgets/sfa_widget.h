@@ -86,6 +86,7 @@ private:
     QList<LoginPlugin*> filtrateAuthPlugins(const QList<LoginPlugin*> &plugins) const;
     AuthCustom *currentAuthCustom() const;
     void removeAuthButton(AuthCustom *auth);
+    bool authVerificationInProgress() const;
 
 private:
     QVBoxLayout *m_mainLayout;

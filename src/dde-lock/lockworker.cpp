@@ -217,9 +217,12 @@ void LockWorker::initConnections()
         }
     });
     connect(m_authFramework, &DeepinAuthFramework::DeviceChanged, this, [this](const int type, const int state) {
-        // 单因认证：设备变化由 DA session 自行更新 FactorsInfo，
+        // 单因认证：仅当变更的是指纹、且 DA 可用时，才由 DA session 原地更新 FactorsInfo，
         // 客户端不再拆会话重建，避免唤醒时取消刚启动的指纹认证。
-        if (!m_model->getAuthProperty().MFAFlag) {
+        // 其它设备类型、PAM 回退及多因场景仍按原逻辑重建，避免因子陈旧。
+        if (!m_model->getAuthProperty().MFAFlag
+            && m_model->getAuthProperty().FrameworkState == AuthCommon::Available
+            && (type & AT_Fingerprint)) {
             qCInfo(DDE_SHELL) << "Single-factor device changed, keep auth session. type:" << type << "state:" << state;
             return;
         }
