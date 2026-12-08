@@ -217,8 +217,14 @@ void LockWorker::initConnections()
         }
     });
     connect(m_authFramework, &DeepinAuthFramework::DeviceChanged, this, [this](const int type, const int state) {
-        // 如果是单因或者多因且包含该类型认证，需要重新创建认证
-        if (m_model->visible() && (!m_model->getAuthProperty().MFAFlag || (m_model->getAuthProperty().MFAFlag && (m_model->getAuthProperty().AuthType & type)))) {
+        // 单因认证：设备变化由 DA session 自行更新 FactorsInfo，
+        // 客户端不再拆会话重建，避免唤醒时取消刚启动的指纹认证。
+        if (!m_model->getAuthProperty().MFAFlag) {
+            qCInfo(DDE_SHELL) << "Single-factor device changed, keep auth session. type:" << type << "state:" << state;
+            return;
+        }
+        // 多因：DA 尚未支持动态因子，仍由客户端重建。
+        if (m_model->visible() && (m_model->getAuthProperty().AuthType & type)) {
             endAuthentication(m_account, AT_All);
             destroyAuthentication(m_account);
             createAuthentication(m_account);
