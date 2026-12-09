@@ -95,6 +95,10 @@ bool SessionConflict::hasActiveSessionConflict(DBusLogin1Manager *login1Inter, c
         }
 
         const QString sessionPath = sessionReply.value().path();
+        const QVariant state = sessionProperty(sessionPath, QStringLiteral("State"));
+        if (state.isValid() && state.toString() == QLatin1String("closing")) {
+            continue;
+        }
         const QVariant type = sessionProperty(sessionPath, QStringLiteral("Type"));
         const QVariant remote = sessionProperty(sessionPath, QStringLiteral("Remote"));
         if (!type.isValid() || !remote.isValid()) {
@@ -144,6 +148,10 @@ int SessionConflict::countActiveRemoteUsers(DBusLogin1Manager *login1Inter, cons
         }
 
         const QString sessionPath = sessionReply.value().path();
+        const QVariant state = sessionProperty(sessionPath, QStringLiteral("State"));
+        if (state.isValid() && state.toString() == QLatin1String("closing")) {
+            continue;
+        }
         const QVariant remote = sessionProperty(sessionPath, QStringLiteral("Remote"));
         const QVariant service = sessionProperty(sessionPath, QStringLiteral("Service"));
         if (!remote.isValid() || !service.isValid()) {
