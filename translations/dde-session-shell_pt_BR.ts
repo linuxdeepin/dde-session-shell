@@ -38,7 +38,7 @@
     </message>
     <message>
         <source>Verify your Face ID</source>
-        <translation>Verifique seu Face ID</translation>
+        <translation>Autentique-se com seu rosto</translation>
     </message>
     <message>
         <source>Face ID locked, use password please</source>
@@ -92,7 +92,7 @@
     </message>
     <message>
         <source>Verify your Iris ID</source>
-        <translation>Verifique sua Íris ID</translation>
+        <translation>Autentique-se com sua íris</translation>
     </message>
     <message>
         <source>Iris ID locked, use password please</source>
