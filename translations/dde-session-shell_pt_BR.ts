@@ -53,7 +53,7 @@
     <name>AuthFingerprint</name>
     <message>
         <source>Verify your fingerprint</source>
-        <translation>Posicione seu dedo no leitor</translation>
+        <translation>Autentique-se com sua impressão digital</translation>
     </message>
     <message>
         <source>Verification successful</source>
