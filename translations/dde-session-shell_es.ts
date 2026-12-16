@@ -3,19 +3,19 @@
     <name>ActiveSessionConfirmWidget</name>
     <message>
         <source>Confirm Login</source>
-        <translation type="unfinished"/>
+        <translation>Confirmar inicio de sesión</translation>
     </message>
     <message>
         <source>Cancel</source>
-        <translation type="unfinished"/>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <source>This account is already logged in elsewhere. Continuing will force logout the existing session. Proceed with login?</source>
-        <translation type="unfinished"/>
+        <translation>Esta cuenta ya ha iniciado sesión en otro lugar. Si continúas, se cerrará la sesión existente. ¿Deseas continuar con el inicio de sesión?</translation>
     </message>
     <message>
         <source>Two remote users are already signed in, which is the maximum allowed. Wait for a remote user to sign out, then try again.</source>
-        <translation type="unfinished"/>
+        <translation>Ya hay dos usuarios remotos conectados, lo cual constituye el máximo permitido. Espere a que un usuario remoto cierre su sesión y, a continuación, vuelva a intentarlo.</translation>
     </message>
 </context>
 <context>
