@@ -149,10 +149,6 @@
         <translation><numerusform>Riprova tra %n minuti</numerusform><numerusform>Riprova tra %n minuti</numerusform><numerusform>Riprova tra %n minuti</numerusform></translation>
     </message>
     <message>
-        <source>Reset Password</source>
-        <translation>Reset password</translation>
-    </message>
-    <message>
         <source>Forgot password?</source>
         <translation>Password dimenticata?</translation>
     </message>
@@ -166,10 +162,6 @@
     <message numerus="yes">
         <source>Please try again %n minutes later</source>
         <translation><numerusform>Riprova tra %n minuti</numerusform><numerusform>Riprova tra %n minuti</numerusform><numerusform>Riprova tra %n minuti</numerusform></translation>
-    </message>
-    <message>
-        <source>Reset Password</source>
-        <translation>Reset password</translation>
     </message>
     <message>
         <source>Forgot password?</source>
@@ -512,6 +504,21 @@
     <message>
         <source>Turn off</source>
         <translation>Disattiva</translation>
+    </message>
+</context>
+<context>
+    <name>AuthModule</name>
+    <message>
+        <source>Reset Password</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Security Questions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Forgot password?</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 </TS>
