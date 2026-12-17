@@ -149,10 +149,6 @@
         <translation><numerusform>%n مىنۇتتىن كېيىن قايتا سىناڭ</numerusform><numerusform>%n مىنۇتتىن كېيىن قايتا سىناڭ</numerusform></translation>
     </message>
     <message>
-        <source>Reset Password</source>
-        <translation>قايتا پارول تەكشەش</translation>
-    </message>
-    <message>
         <source>Forgot password?</source>
         <translation>پارول  قايتۇرۇش </translation>
     </message>
@@ -166,10 +162,6 @@
     <message numerus="yes">
         <source>Please try again %n minutes later</source>
         <translation><numerusform>%n مىنۇتتىن كېيىن قايتا سىناڭ</numerusform><numerusform>%n مىنۇتتىن كېيىن قايتا سىناڭ</numerusform></translation>
-    </message>
-    <message>
-        <source>Reset Password</source>
-        <translation>قايتا پارول تەكشەش</translation>
     </message>
     <message>
         <source>Forgot password?</source>
@@ -512,6 +504,21 @@
     <message>
         <source>Turn off</source>
         <translation>تاقا</translation>
+    </message>
+</context>
+<context>
+    <name>AuthModule</name>
+    <message>
+        <source>Reset Password</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Security Questions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Forgot password?</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 </TS>
