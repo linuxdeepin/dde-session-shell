@@ -149,10 +149,6 @@
         <translation><numerusform>%n минутын дараа дахин оролдоно уу</numerusform><numerusform>%n минутын дараа дахин оролдоно уу</numerusform></translation>
     </message>
     <message>
-        <source>Reset Password</source>
-        <translation>Нууц үг шинэчлэх</translation>
-    </message>
-    <message>
         <source>Forgot password?</source>
         <translation>Нууц үгээ мартсан уу?</translation>
     </message>
@@ -166,10 +162,6 @@
     <message numerus="yes">
         <source>Please try again %n minutes later</source>
         <translation><numerusform>%n минутын дараа дахин оролдоно уу</numerusform><numerusform>%n минутын дараа дахин оролдоно уу</numerusform></translation>
-    </message>
-    <message>
-        <source>Reset Password</source>
-        <translation>Нууц үг шинэчлэх</translation>
     </message>
     <message>
         <source>Forgot password?</source>
@@ -512,6 +504,21 @@
     <message>
         <source>Turn off</source>
         <translation>Унтраах</translation>
+    </message>
+</context>
+<context>
+    <name>AuthModule</name>
+    <message>
+        <source>Reset Password</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Security Questions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Forgot password?</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 </TS>
