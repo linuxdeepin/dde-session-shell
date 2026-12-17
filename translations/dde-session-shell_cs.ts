@@ -149,10 +149,6 @@
         <translation><numerusform>Prosím, zkuste znovu za %n minutu</numerusform><numerusform>Prosím, zkuste znovu za %n minuty</numerusform><numerusform>Prosím, zkuste znovu za %n minut</numerusform><numerusform>Prosím, zkuste znovu za %n minuty</numerusform></translation>
     </message>
     <message>
-        <source>Reset Password</source>
-        <translation>Nastavit heslo znovu</translation>
-    </message>
-    <message>
         <source>Forgot password?</source>
         <translation>Zapomněli jste heslo?</translation>
     </message>
@@ -166,10 +162,6 @@
     <message numerus="yes">
         <source>Please try again %n minutes later</source>
         <translation><numerusform>Prosím, zkuste znovu za %n minutu</numerusform><numerusform>Prosím, zkuste znovu za %n minuty</numerusform><numerusform>Prosím, zkuste znovu za %n minut</numerusform><numerusform>Prosím, zkuste znovu za %n minuty</numerusform></translation>
-    </message>
-    <message>
-        <source>Reset Password</source>
-        <translation>Nastavit heslo znovu</translation>
     </message>
     <message>
         <source>Forgot password?</source>
@@ -512,6 +504,21 @@
     <message>
         <source>Turn off</source>
         <translation>Vypnout</translation>
+    </message>
+</context>
+<context>
+    <name>AuthModule</name>
+    <message>
+        <source>Reset Password</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Security Questions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Forgot password?</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 </TS>
