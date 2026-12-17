@@ -149,10 +149,6 @@
         <translation><numerusform>Пожалуйста, повторите через %n мин.</numerusform><numerusform>Пожалуйста, повторите через %n мин.</numerusform><numerusform>Пожалуйста, повторите через %n мин.</numerusform><numerusform>Повторите попытку через %n мин.</numerusform></translation>
     </message>
     <message>
-        <source>Reset Password</source>
-        <translation>Сброс пароля</translation>
-    </message>
-    <message>
         <source>Forgot password?</source>
         <translation>Забыли пароль?</translation>
     </message>
@@ -166,10 +162,6 @@
     <message numerus="yes">
         <source>Please try again %n minutes later</source>
         <translation><numerusform>Повторите попытку через %n мин.</numerusform><numerusform>Повторите попытку через %n мин.</numerusform><numerusform>Повторите попытку через %n мин.</numerusform><numerusform>Повторите попытку через %n мин.</numerusform></translation>
-    </message>
-    <message>
-        <source>Reset Password</source>
-        <translation>Сброс пароля</translation>
     </message>
     <message>
         <source>Forgot password?</source>
@@ -512,6 +504,21 @@
     <message>
         <source>Turn off</source>
         <translation>Выключить</translation>
+    </message>
+</context>
+<context>
+    <name>AuthModule</name>
+    <message>
+        <source>Reset Password</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Security Questions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Forgot password?</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 </TS>
