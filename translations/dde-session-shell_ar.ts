@@ -149,10 +149,6 @@
         <translation><numerusform>يرجى المحاولة مرة أخرى بعد %n دقيقة</numerusform><numerusform>يرجى المحاولة مرة أخرى بعد %n دقيقة</numerusform><numerusform>يرجى المحاولة مرة أخرى بعد %n دقيقة</numerusform><numerusform>يرجى المحاولة مرة أخرى بعد %n دقائق</numerusform><numerusform>يرجى المحاولة مرة أخرى بعد %n دقيقة</numerusform><numerusform>يرجى المحاولة مرة أخرى بعد %n دقيقة</numerusform></translation>
     </message>
     <message>
-        <source>Reset Password</source>
-        <translation>إعادة تعيين كلمة المرور</translation>
-    </message>
-    <message>
         <source>Forgot password?</source>
         <translation>نسيت كلمة المرور؟</translation>
     </message>
@@ -166,10 +162,6 @@
     <message numerus="yes">
         <source>Please try again %n minutes later</source>
         <translation><numerusform>يرجى المحاولة مرة أخرى بعد %n دقيقة</numerusform><numerusform>يرجى المحاولة مرة أخرى بعد %n دقيقة</numerusform><numerusform>يرجى المحاولة مرة أخرى بعد %n دقيقة</numerusform><numerusform>يرجى المحاولة مرة أخرى بعد %n دقائق</numerusform><numerusform>يرجى المحاولة مرة أخرى بعد %n دقيقة</numerusform><numerusform>يرجى المحاولة مرة أخرى بعد %n دقيقة</numerusform></translation>
-    </message>
-    <message>
-        <source>Reset Password</source>
-        <translation>إعادة تعيين كلمة المرور</translation>
     </message>
     <message>
         <source>Forgot password?</source>
@@ -512,6 +504,21 @@
     <message>
         <source>Turn off</source>
         <translation>ايقاف</translation>
+    </message>
+</context>
+<context>
+    <name>AuthModule</name>
+    <message>
+        <source>Reset Password</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Security Questions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Forgot password?</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 </TS>
