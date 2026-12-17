@@ -149,10 +149,6 @@
         <translation><numerusform>Ju lutemi, riprovoni pas %n minute</numerusform><numerusform>Ju lutemi, riprovoni pas %n minutash</numerusform></translation>
     </message>
     <message>
-        <source>Reset Password</source>
-        <translation>Ricaktoni Fjalëkalimin</translation>
-    </message>
-    <message>
         <source>Forgot password?</source>
         <translation>Harruat fjalëkalimin?</translation>
     </message>
@@ -166,10 +162,6 @@
     <message numerus="yes">
         <source>Please try again %n minutes later</source>
         <translation><numerusform>Ju lutemi, riprovoni pas %n minute</numerusform><numerusform>Ju lutemi, riprovoni pas %n minutash</numerusform></translation>
-    </message>
-    <message>
-        <source>Reset Password</source>
-        <translation>Ricaktoni Fjalëkalimin</translation>
     </message>
     <message>
         <source>Forgot password?</source>
@@ -512,6 +504,21 @@
     <message>
         <source>Turn off</source>
         <translation>Çaktivizoje</translation>
+    </message>
+</context>
+<context>
+    <name>AuthModule</name>
+    <message>
+        <source>Reset Password</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Security Questions</source>
+        <translation type="unfinished"/>
+    </message>
+    <message>
+        <source>Forgot password?</source>
+        <translation type="unfinished"/>
     </message>
 </context>
 </TS>
