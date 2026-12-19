@@ -22,7 +22,7 @@
     <name>AuthFace</name>
     <message>
         <source>Face ID</source>
-        <translation>Gesichtsidentifizierung</translation>
+        <translation>Gesichts-ID</translation>
     </message>
     <message>
         <source>Verification successful</source>
@@ -76,7 +76,7 @@
     <name>AuthIris</name>
     <message>
         <source>Iris ID</source>
-        <translation type="unfinished"/>
+        <translation>Augen-ID</translation>
     </message>
     <message>
         <source>Verification successful</source>
@@ -92,7 +92,7 @@
     </message>
     <message>
         <source>Verify your Iris ID</source>
-        <translation type="unfinished"/>
+        <translation>Verifizieren Sie Ihre Augen-ID</translation>
     </message>
     <message>
         <source>Iris ID locked, use password please</source>
