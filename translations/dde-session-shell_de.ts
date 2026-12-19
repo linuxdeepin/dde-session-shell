@@ -22,7 +22,7 @@
     <name>AuthFace</name>
     <message>
         <source>Face ID</source>
-        <translation type="unfinished"/>
+        <translation>Gesichtsidentifizierung</translation>
     </message>
     <message>
         <source>Verification successful</source>
@@ -38,11 +38,11 @@
     </message>
     <message>
         <source>Verify your Face ID</source>
-        <translation type="unfinished"/>
+        <translation>Verifizieren Sie Ihr Gesicht</translation>
     </message>
     <message>
         <source>Face ID locked, use password please</source>
-        <translation type="unfinished"/>
+        <translation>Gesichts-ID gesperrt, bitte Passwort verwenden</translation>
     </message>
     <message>
         <source>Device unavailable!</source>
