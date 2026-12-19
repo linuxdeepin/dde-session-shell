@@ -96,26 +96,26 @@
     </message>
     <message>
         <source>Iris ID locked, use password please</source>
-        <translation type="unfinished"/>
+        <translation>Augen-ID gesperrt, bitte Passwort verwenden</translation>
     </message>
 </context>
 <context>
     <name>AuthPasskey</name>
     <message>
         <source>Please plug in the security key</source>
-        <translation type="unfinished"/>
+        <translation>Bitte den Sicherheitsschlüssel einstecken</translation>
     </message>
     <message>
         <source>Verification successful</source>
-        <translation type="unfinished"/>
+        <translation>Verifizierung erfolgreich</translation>
     </message>
     <message>
         <source>Verification failed</source>
-        <translation type="unfinished"/>
+        <translation>Verifizierung fehlgeschlagen</translation>
     </message>
     <message>
         <source>Identifying the security key</source>
-        <translation type="unfinished"/>
+        <translation>Identifizieren des Sicherheitsschlüssels</translation>
     </message>
 </context>
 <context>
