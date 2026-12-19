@@ -15,7 +15,7 @@
     </message>
     <message>
         <source>Two remote users are already signed in, which is the maximum allowed. Wait for a remote user to sign out, then try again.</source>
-        <translation type="unfinished"/>
+        <translation>Zwei Fernzugriff-Benutzer sind schon angemeldet, welche maximal erlaubt sind. Warten Sie bis einer sich abmeldet und versuchen Sie es erneut.</translation>
     </message>
 </context>
 <context>
