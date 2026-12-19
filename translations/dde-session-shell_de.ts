@@ -477,11 +477,11 @@
     </message>
     <message>
         <source>Closing the programs and shutting down, please wait...</source>
-        <translation type="unfinished"/>
+        <translation>Es werden Programme geschlossen und der Rechner heruntergefahren, bitte warten…</translation>
     </message>
     <message>
         <source>Closing the programs and rebooting, please wait...</source>
-        <translation type="unfinished"/>
+        <translation>Es werden Programme geschlossen und der Rechner neugestartet, bitte warten…</translation>
     </message>
     <message>
         <source>Closing the programs and logging out, please wait...</source>
