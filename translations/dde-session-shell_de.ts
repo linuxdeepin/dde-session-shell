@@ -215,7 +215,7 @@
     </message>
     <message numerus="yes">
         <source>Your password will expire in %n days, please change it timely</source>
-        <translation type="unfinished"><numerusform></numerusform><numerusform></numerusform></translation>
+        <translation><numerusform>Ihr Passwort läuft in %d Tagen ab, bitte ändern Sie es rechtzeitig</numerusform><numerusform>Ihr Passwort läuft in %d Tagen ab, bitte ändern Sie es rechtzeitig</numerusform></translation>
     </message>
     <message>
         <source>Password expired, please change</source>
