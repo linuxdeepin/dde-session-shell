@@ -223,18 +223,18 @@
     </message>
     <message>
         <source>Your password has expired. Please contact the administrator to change it</source>
-        <translation type="unfinished"/>
+        <translation>Ihr Passwort ist abgelaufen. Bitte bitten Sie ihren Systemadministrator es zu ändern</translation>
     </message>
     <message>
         <source>Terminal locked, please contact administrator</source>
-        <translation type="unfinished"/>
+        <translation>Terminal ist gesperrt, bitte kontaktieren Sie ihre Administrator</translation>
     </message>
 </context>
 <context>
     <name>DeepinAuthFramework</name>
     <message>
         <source>Wrong Password</source>
-        <translation type="unfinished"/>
+        <translation>Falsches Passwort</translation>
     </message>
 </context>
 <context>
