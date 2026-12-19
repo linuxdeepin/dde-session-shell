@@ -256,7 +256,7 @@
     </message>
     <message>
         <source>The reason of inhibit.</source>
-        <translation type="unfinished"/>
+        <translation>Zurückweisungsgrund.</translation>
     </message>
 </context>
 <context>
@@ -383,7 +383,7 @@
     <name>UpdateWorker</name>
     <message>
         <source>Update</source>
-        <translation type="unfinished"/>
+        <translation>Aktualisieren</translation>
     </message>
     <message>
         <source>Please plug in and then install updates.</source>
