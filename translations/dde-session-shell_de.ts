@@ -387,26 +387,26 @@
     </message>
     <message>
         <source>Please plug in and then install updates.</source>
-        <translation type="unfinished"/>
+        <translation>Bitte ans Stromnetz anschließen un dann Aktualisierungen installieren</translation>
     </message>
 </context>
 <context>
     <name>UsersWithTheSameName</name>
     <message>
         <source>Return</source>
-        <translation type="unfinished"/>
+        <translation>Zurück</translation>
     </message>
     <message>
         <source>Please select the account for login</source>
-        <translation type="unfinished"/>
+        <translation>Bitte Wählen Sie das Konto für die Anmeldung aus</translation>
     </message>
     <message>
         <source>Local Account</source>
-        <translation type="unfinished"/>
+        <translation>Lokales Konto</translation>
     </message>
     <message>
         <source>Domain Account</source>
-        <translation type="unfinished"/>
+        <translation>Domänenkonto</translation>
     </message>
 </context>
 <context>
