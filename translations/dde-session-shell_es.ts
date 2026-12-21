@@ -510,15 +510,15 @@
     <name>AuthModule</name>
     <message>
         <source>Reset Password</source>
-        <translation type="unfinished"/>
+        <translation>Restablecer contraseña</translation>
     </message>
     <message>
         <source>Security Questions</source>
-        <translation type="unfinished"/>
+        <translation>Preguntas de seguridad</translation>
     </message>
     <message>
         <source>Forgot password?</source>
-        <translation type="unfinished"/>
+        <translation>¿Olvidó su contraseña?</translation>
     </message>
 </context>
 </TS>
