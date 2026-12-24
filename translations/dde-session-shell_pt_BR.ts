@@ -447,15 +447,15 @@
     </message>
     <message>
         <source>Password does not meet the local password rules.</source>
-        <translation type="unfinished"/>
+        <translation>A senha não atende às regras locais de segurança.</translation>
     </message>
     <message>
         <source>Password cannot be empty</source>
-        <translation type="unfinished"/>
+        <translation>A senha não pode ficar vazia</translation>
     </message>
     <message>
         <source>The two password inputs are inconsistent.</source>
-        <translation type="unfinished"/>
+        <translation>As senhas informadas não coincidem.</translation>
     </message>
     <message>
         <source>New password must differ from the current password</source>
