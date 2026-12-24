@@ -411,19 +411,19 @@
     </message>
     <message>
         <source>Unlock</source>
-        <translation type="unfinished"/>
+        <translation>Desbloquear</translation>
     </message>
     <message>
         <source>Checking password expiration...</source>
-        <translation type="unfinished"/>
+        <translation>Verificando a validade da senha...</translation>
     </message>
     <message>
         <source>Changing password...</source>
-        <translation type="unfinished"/>
+        <translation>Alterando a senha...</translation>
     </message>
     <message>
         <source>Password expired. Please change it.</source>
-        <translation type="unfinished"/>
+        <translation>A senha expirou. Altere-a para continuar.</translation>
     </message>
     <message>
         <source>Password must have at least %1 characters</source>
