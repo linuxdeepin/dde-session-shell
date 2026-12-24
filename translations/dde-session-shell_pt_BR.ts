@@ -459,11 +459,11 @@
     </message>
     <message>
         <source>New password must differ from the current password</source>
-        <translation type="unfinished"/>
+        <translation>A nova senha deve ser diferente da senha atual</translation>
     </message>
     <message>
         <source>The hint is visible to all users. Do not include the password here.</source>
-        <translation type="unfinished"/>
+        <translation>A dica fica visível para todos os usuários. Não inclua a senha aqui.</translation>
     </message>
 </context>
 <context>
@@ -478,7 +478,7 @@
     </message>
     <message>
         <source>Unable to verify the current account for password change.</source>
-        <translation type="unfinished"/>
+        <translation>Não foi possível verificar a conta atual para alterar a senha.</translation>
     </message>
 </context>
 <context>
