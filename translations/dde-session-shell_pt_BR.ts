@@ -336,11 +336,11 @@
     </message>
     <message>
         <source>The password cannot be empty or contain a line break.</source>
-        <translation type="unfinished"/>
+        <translation>A senha não pode ficar vazia nem conter quebras de linha.</translation>
     </message>
     <message>
         <source>The two password inputs are inconsistent.</source>
-        <translation type="unfinished"/>
+        <translation>As senhas informadas não coincidem.</translation>
     </message>
     <message>
         <source>The hint is visible to all users. Do not include the password here.</source>
