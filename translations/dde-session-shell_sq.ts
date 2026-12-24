@@ -328,15 +328,15 @@
     </message>
     <message>
         <source>A password expiration check is still running. Please try again shortly.</source>
-        <translation type="unfinished"/>
+        <translation>Është ende duke u kryer një kontroll skadimi fjalëkalimi. Ju lutemi, riprovoni pas pak.</translation>
     </message>
     <message>
         <source>Unable to check password expiration or account access. Please authenticate again.</source>
-        <translation type="unfinished"/>
+        <translation>S’arrihet të kontrollohet skadim fjalëkalimi, ose përdorim llogarie. Ju lutemi, ribëni mirëfilltësimin.</translation>
     </message>
     <message>
         <source>The password cannot be empty or contain a line break.</source>
-        <translation type="unfinished"/>
+        <translation>Fjalëkalimi s’mund të jetë i zbrazët, apo të përmbajë një ndërprerje rreshti.</translation>
     </message>
     <message>
         <source>The two password inputs are inconsistent.</source>
