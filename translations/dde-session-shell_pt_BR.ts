@@ -280,7 +280,7 @@
     </message>
     <message>
         <source>Failed to sign out other sessions</source>
-        <translation type="unfinished"/>
+        <translation>Não foi possível encerrar as outras sessões</translation>
     </message>
     <message>
         <source>Session sign-out timed out. Please retry.</source>
