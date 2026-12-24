@@ -324,7 +324,7 @@
     </message>
     <message>
         <source>Unable to check password expiration. Please authenticate again.</source>
-        <translation type="unfinished"/>
+        <translation>S’arrihet të kontrollohet skadim fjalëkalimi. Ju lutemi, ribëni mirëfilltësimin.</translation>
     </message>
     <message>
         <source>A password expiration check is still running. Please try again shortly.</source>
