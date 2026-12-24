@@ -257,7 +257,7 @@
     </message>
     <message>
         <source>Use English letters, numbers, half-width symbols and spaces for the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Përdorni për fjalëkalimin e ri shkronja të anglishtes, numra, simbole në gjysmë gjerësi dhe hapësira.</translation>
     </message>
     <message>
         <source>The hint is visible to all users. Do not include the password here.</source>
@@ -348,7 +348,7 @@
     </message>
     <message>
         <source>Use English letters, numbers, half-width symbols and spaces for the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Përdorni për fjalëkalimin e ri shkronja të anglishtes, numra, simbole në gjysmë gjerësi dhe hapësira.</translation>
     </message>
     <message>
         <source>New password must differ from the current password</source>
@@ -435,7 +435,7 @@
     </message>
     <message>
         <source>Use English letters, numbers, half-width symbols and spaces for the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Përdorni për fjalëkalimin e ri shkronja të anglishtes, numra, simbole në gjysmë gjerësi dhe hapësira.</translation>
     </message>
     <message>
         <source>The password should differ from the username</source>
@@ -478,7 +478,7 @@
     </message>
     <message>
         <source>Unable to verify the current account for password change.</source>
-        <translation type="unfinished"/>
+        <translation>S’arrihet të verifikohet llogaria e tanishme për ndryshim fjalëkalimi.</translation>
     </message>
 </context>
 <context>
