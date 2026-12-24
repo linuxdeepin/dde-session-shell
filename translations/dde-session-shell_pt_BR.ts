@@ -284,7 +284,7 @@
     </message>
     <message>
         <source>Session sign-out timed out. Please retry.</source>
-        <translation type="unfinished"/>
+        <translation>O tempo limite para encerrar as outras sessões foi atingido. Tente novamente.</translation>
     </message>
 </context>
 <context>
@@ -320,7 +320,7 @@
     <name>LockPasswordChange</name>
     <message>
         <source>Password change timed out. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>O tempo limite para alterar a senha foi atingido. Tente novamente.</translation>
     </message>
     <message>
         <source>Unable to check password expiration. Please authenticate again.</source>
