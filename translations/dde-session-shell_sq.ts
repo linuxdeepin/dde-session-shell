@@ -364,11 +364,11 @@
     </message>
     <message>
         <source>Checking password expiration...</source>
-        <translation type="unfinished"/>
+        <translation>Po kontrollohet skadim fjalëkalimi…</translation>
     </message>
     <message>
         <source>Please enter the old password.</source>
-        <translation type="unfinished"/>
+        <translation>Ju lutemi, jepni fjalëkalimin e vjetër.</translation>
     </message>
     <message>
         <source>Please enter the new password.</source>
