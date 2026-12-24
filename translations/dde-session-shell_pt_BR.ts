@@ -356,19 +356,19 @@
     </message>
     <message>
         <source>Password change failed. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>Não foi possível alterar a senha. Tente novamente.</translation>
     </message>
     <message>
         <source>Unable to run the password change process. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>Não foi possível iniciar o processo de alteração da senha. Tente novamente.</translation>
     </message>
     <message>
         <source>Checking password expiration...</source>
-        <translation type="unfinished"/>
+        <translation>Verificando a validade da senha...</translation>
     </message>
     <message>
         <source>Please enter the old password.</source>
-        <translation type="unfinished"/>
+        <translation>Digite a senha atual.</translation>
     </message>
     <message>
         <source>Please enter the new password.</source>
