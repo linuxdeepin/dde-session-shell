@@ -328,11 +328,11 @@
     </message>
     <message>
         <source>A password expiration check is still running. Please try again shortly.</source>
-        <translation type="unfinished"/>
+        <translation>A verificação da validade da senha ainda está em andamento. Tente novamente em instantes.</translation>
     </message>
     <message>
         <source>Unable to check password expiration or account access. Please authenticate again.</source>
-        <translation type="unfinished"/>
+        <translation>Não foi possível verificar a validade da senha ou o acesso à conta. Autentique-se novamente.</translation>
     </message>
     <message>
         <source>The password cannot be empty or contain a line break.</source>
