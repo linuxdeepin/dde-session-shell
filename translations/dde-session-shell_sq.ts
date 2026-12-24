@@ -372,30 +372,30 @@
     </message>
     <message>
         <source>Please enter the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Ju lutemi, jepni fjalëkalimin e ri.</translation>
     </message>
     <message>
         <source>Confirm the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Ripohoni fjalëkalimin e ri.</translation>
     </message>
     <message>
         <source>Changing password...</source>
-        <translation type="unfinished"/>
+        <translation>Po ndryshohet fjalëkalimi…</translation>
     </message>
 </context>
 <context>
     <name>LockPasswordChangeWidget</name>
     <message>
         <source>Please enter the old password.</source>
-        <translation type="unfinished"/>
+        <translation>Ju lutemi, jepni fjalëkalimin e vjetër.</translation>
     </message>
     <message>
         <source>Please enter the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Ju lutemi, jepni fjalëkalimin e ri.</translation>
     </message>
     <message>
         <source>Confirm the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Ripohoni fjalëkalimin e ri.</translation>
     </message>
     <message>
         <source>Password Hint(optional)</source>
