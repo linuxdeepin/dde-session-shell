@@ -261,7 +261,7 @@
     </message>
     <message>
         <source>The hint is visible to all users. Do not include the password here.</source>
-        <translation type="unfinished"/>
+        <translation>A dica fica visível para todos os usuários. Não informe a senha aqui.</translation>
     </message>
 </context>
 <context>
@@ -276,7 +276,7 @@
     </message>
     <message>
         <source>Password change failed. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>Não foi possível alterar a senha. Tente novamente.</translation>
     </message>
     <message>
         <source>Failed to sign out other sessions</source>
