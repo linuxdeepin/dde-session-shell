@@ -427,23 +427,23 @@
     </message>
     <message>
         <source>Password must have at least %1 characters</source>
-        <translation type="unfinished"/>
+        <translation>A senha deve ter pelo menos %1 caracteres</translation>
     </message>
     <message>
         <source>Password must be no more than %1 characters</source>
-        <translation type="unfinished"/>
+        <translation>A senha deve ter no máximo %1 caracteres</translation>
     </message>
     <message>
         <source>Use English letters, numbers, half-width symbols and spaces for the new password.</source>
-        <translation type="unfinished"/>
+        <translation>A nova senha deve conter letras do alfabeto inglês, números, símbolos de meia largura e espaços.</translation>
     </message>
     <message>
         <source>The password should differ from the username</source>
-        <translation type="unfinished"/>
+        <translation>A senha deve ser diferente do nome de usuário</translation>
     </message>
     <message>
         <source>Password must contain at least %1 types of characters</source>
-        <translation type="unfinished"/>
+        <translation>A senha deve conter pelo menos %1 tipos de caracteres</translation>
     </message>
     <message>
         <source>Password does not meet the local password rules.</source>
