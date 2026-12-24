@@ -324,7 +324,7 @@
     </message>
     <message>
         <source>Unable to check password expiration. Please authenticate again.</source>
-        <translation type="unfinished"/>
+        <translation>Não foi possível verificar a expiração da senha. Autentique-se novamente.</translation>
     </message>
     <message>
         <source>A password expiration check is still running. Please try again shortly.</source>
