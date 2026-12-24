@@ -284,7 +284,7 @@
     </message>
     <message>
         <source>Session sign-out timed out. Please retry.</source>
-        <translation type="unfinished"/>
+        <translation>Daljes nga sesioni i mbaroi koha. Ju lutemi, riprovoni.</translation>
     </message>
 </context>
 <context>
@@ -320,7 +320,7 @@
     <name>LockPasswordChange</name>
     <message>
         <source>Password change timed out. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>Ndryshimit të fjalëkalimit i mbaroi koha. Ju lutemi, riprovoni.</translation>
     </message>
     <message>
         <source>Unable to check password expiration. Please authenticate again.</source>
