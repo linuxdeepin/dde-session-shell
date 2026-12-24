@@ -257,7 +257,7 @@
     </message>
     <message>
         <source>Use English letters, numbers, half-width symbols and spaces for the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Use letras do alfabeto inglês, números, símbolos de meia largura e espaços na nova senha.</translation>
     </message>
     <message>
         <source>The hint is visible to all users. Do not include the password here.</source>
