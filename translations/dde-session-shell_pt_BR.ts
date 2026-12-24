@@ -352,7 +352,7 @@
     </message>
     <message>
         <source>New password must differ from the current password</source>
-        <translation type="unfinished"/>
+        <translation>A nova senha deve ser diferente da senha atual</translation>
     </message>
     <message>
         <source>Password change failed. Please try again.</source>
