@@ -344,11 +344,11 @@
     </message>
     <message>
         <source>The hint is visible to all users. Do not include the password here.</source>
-        <translation type="unfinished"/>
+        <translation>A dica fica visível para todos os usuários. Não inclua a senha aqui.</translation>
     </message>
     <message>
         <source>Use English letters, numbers, half-width symbols and spaces for the new password.</source>
-        <translation type="unfinished"/>
+        <translation>A nova senha deve conter letras do alfabeto inglês, números, símbolos de meia largura e espaços.</translation>
     </message>
     <message>
         <source>New password must differ from the current password</source>
