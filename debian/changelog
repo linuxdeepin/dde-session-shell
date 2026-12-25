@@ -1,169 +1,600 @@
-dde-session-shell (5.6.12) unstable; urgency=medium
+dde-session-shell (6.2.4) unstable; urgency=medium
+
+  * fix: allow switching auth type after password expires
+  * fix: harden D-Bus auth and process execution security
+
+ -- Fangxun Zhao <zhaofangxun@uniontech.com>  Tue, 22 Dec 2026 19:30:13 +0800
+
+dde-session-shell (6.2.3) unstable; urgency=medium
+
+  * Release 6.2.3
+
+ -- Zhao Fangxun <zhaofangxun@uniontech.com>  Fri, 04 Dec 2026 16:44:46 +0800
+
+dde-session-shell (6.2.2) unstable; urgency=medium
+
+  * chore: Sync release-line guard template
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zhaofangxun <zhaofangxun@uniontech.com>  Tue, 01 Dec 2026 20:26:36 +0800
+
+dde-session-shell (6.2.1) unstable; urgency=medium
+
+  * Release 6.2.1
+
+ -- zhaofangxun <zhaofangxun@uniontech.com>  Thu, 19 Nov 2026 20:49:24 +0800
+
+dde-session-shell (6.2.0) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+  * fix: declare password change build dependencies
+  * sync: from linuxdeepin/dde-session-shell
+  * chore: Sync by
+    https://github.com/linuxdeepin/.github/commit/88d36aea6c90c8d1de4d42
+    c68aebbf72bcb80b1c
+
+ -- zhangkun <zhangkun2@uniontech.com>  Tue, 17 Nov 2026 22:08:32 +0800
+
+dde-session-shell (6.0.71) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zhangkun <zhangkun2@uniontech.com>  Tue, 20 Oct 2026 21:31:04 +0800
+
+dde-session-shell (6.0.70) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zhangkun <zhangkun2@uniontech.com>  Thu, 15 Oct 2026 21:34:52 +0800
+
+dde-session-shell (6.0.69) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zhangkun <zhangkun2@uniontech.com>  Mon, 12 Oct 2026 18:19:13 +0800
+
+dde-session-shell (6.0.68) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zhangkun <zhangkun2@uniontech.com>  Tue, 22 Sep 2026 20:47:07 +0800
+
+dde-session-shell (6.0.67) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell (#531)
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zhangkun <zhangkun2@uniontech.com>  Thu, 10 Sep 2026 20:27:49 +0800
+
+dde-session-shell (6.0.66) unstable; urgency=medium
+
+  * chore: remove deprecated dde-network-dialog
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zhangkun <zhangkun2@uniontech.com>  Tue, 18 Aug 2026 13:26:01 +0800
+
+dde-session-shell (6.0.65) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+  * feat: add var/lib/dde-session-shell to package install list
+
+ -- zhangkun <zhangkun2@uniontech.com>  Thu, 16 Jul 2026 21:50:00 +0800
+
+dde-session-shell (6.0.64) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+  * fix: update dde-daemon dependency version constraint
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+  * chore: Sync by
+    https://github.com/linuxdeepin/.github/commit/126af434677bcf06252378
+    4e2f8e98ecab832e15
+
+ -- zhangkun <zhangkun2@uniontech.com>  Thu, 09 Jul 2026 21:55:37 +0800
+
+dde-session-shell (6.0.63) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zhangkun <zhangkun2@uniontech.com>  Tue, 30 Jun 2026 19:56:05 +0800
+
+dde-session-shell (6.0.62) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zhangkun <zhangkun2@uniontech.com>  Tue, 30 Jun 2026 17:34:58 +0800
+
+dde-session-shell (6.0.61) unstable; urgency=medium
+
+  * Release 6.0.61
+
+ -- xionglinlin <xionglinlin@uniontech.com>  Fri, 12 Jun 2026 11:43:49 +0800
+
+dde-session-shell (6.0.60) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zhangkun <zhangkun2@uniontech.com>  Thu, 11 Jun 2026 21:33:59 +0800
+
+dde-session-shell (6.0.59) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zhangkun <zhangkun2@uniontech.com>  Thu, 14 May 2026 22:11:09 +0800
+
+dde-session-shell (6.0.58) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zhangkun <zhangkun2@uniontech.com>  Fri, 08 May 2026 15:36:19 +0800
+
+dde-session-shell (6.0.57) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+  * feat(gesture): add KWin interaction logging support Add shared
+    logging helpers for KWin-related gesture actions and include
+    package/version context where available. Update finalized event
+    identifiers for existing display and input device logs.
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zhangkun <zhangkun2@uniontech.com>  Fri, 08 May 2026 15:03:28 +0800
+
+dde-session-shell (6.0.56) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zhangkun <zhangkun2@uniontech.com>  Thu, 23 Apr 2026 21:46:37 +0800
+
+dde-session-shell (6.0.55) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zhangkun <zhangkun2@uniontech.com>  Thu, 26 Mar 2026 19:40:05 +0800
+
+dde-session-shell (6.0.54) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zhangkun <zhangkun2@uniontech.com>  Thu, 12 Mar 2026 21:22:15 +0800
+
+dde-session-shell (6.0.53) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zhangkun <zhangkun2@uniontech.com>  Fri, 27 Feb 2026 17:03:15 +0800
+
+dde-session-shell (6.0.52) unstable; urgency=medium
+
+  * Release 6.0.52
+
+ -- zhangkun <zhangkun2@uniontech.com>  Thu, 25 Dec 2025 19:31:24 +0800
+
+dde-session-shell (6.0.51) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+  * feat: add reproducible build parameters
+
+ -- zhaoyingzhen <zhaoyingzhen@uniontech.com>  Thu, 27 Nov 2025 17:34:37 +0800
+
+dde-session-shell (6.0.50) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- caixiangrong <caixiangrong@uniontech.com>  Thu, 06 Nov 2025 16:35:16 +0800
+
+dde-session-shell (6.0.49) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- wujiangyu <wujiangyu@uniontech.com>  Thu, 23 Oct 2025 16:00:57 +0800
+
+dde-session-shell (6.0.48) unstable; urgency=medium
+
+  * chore: remove unused Spanish translation files
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- YeShanShan <yeshanshan@uniontech.com>  Thu, 18 Sep 2025 21:01:20 +0800
+
+dde-session-shell (6.0.47) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell (#461)
+  * sync: from linuxdeepin/dde-session-shell (#459)
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell (#456)
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- Wang Zichong <wangzichong@deepin.org>  Fri, 12 Sep 2025 14:01:07 +0800
+
+dde-session-shell (6.0.46) unstable; urgency=medium
+
+  * Sync: from linuxdeepin/dde-session-shell
+
+ -- zyz <zhaoyingzhen@uniontech.com>  Fri, 05 Sep 2025 09:36:55 +0800
+
+dde-session-shell (6.0.45) unstable; urgency=medium
+
+  * Sync: from linuxdeepin/dde-session-shell
+
+ -- zyz <zhaoyingzhen@uniontech.com>  Thu, 28 Aug 2025 18:29:17 +0800
+
+dde-session-shell (6.0.44) unstable; urgency=medium
+
+  * Sync: from linuxdeepin/dde-session-shell
+  * Sync: from linuxdeepin/dde-session-shell
+  - Updated configs/org.deepin.dde.lock.json
+  * Fix: update homepage url in debian/control
+  * Sync: from linuxdeepin/dde-session-shell
+  * Sync: from linuxdeepin/dde-session-shell
+
+ -- zyz <zhaoyingzhen@uniontech.com>  Thu, 14 Aug 2025 14:52:01 +0800
+
+dde-session-shell (6.0.43) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+  * chore: remove unused Spanish translation files
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- zyz <zhaoyingzhen@uniontech.com>  Fri, 11 Jul 2025 10:32:10 +0800
+
+dde-session-shell (6.0.42) unstable; urgency=medium
+
+  * fix: add hardening compiler flags in debian/rules
+
+ -- WuJiangYu <wujiangyu@uniontech.com>  Thu, 03 Jul 2025 19:55:52 +0800
+
+dde-session-shell (6.0.41) unstable; urgency=medium
+
+  * chore: remove unused Spanish translation files
+
+ -- xionglinlin <xionglinlin@uniontech.com>  Mon, 23 Jun 2025 17:04:03 +0800
+
+dde-session-shell (6.0.40) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- YeShanShan <yeshanshan@uniontech.com>  Thu, 12 Jun 2025 19:33:15 +0800
+
+dde-session-shell (6.0.39) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- YeShanShan <yeshanshan@uniontech.com>  Wed, 28 May 2025 17:17:55 +0800
+
+dde-session-shell (6.0.38) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- YeShanShan <yeshanshan@uniontech.com>  Thu, 15 May 2025 21:30:55 +0800
+
+dde-session-shell (6.0.37) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- YeShanShan <yeshanshan@uniontech.com>  Thu, 08 May 2025 17:36:55 +0800
+
+dde-session-shell (6.0.36) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- YeShanShan <yeshanshan@uniontech.com>  Thu, 08 May 2025 17:36:55 +0800
+
+dde-session-shell (6.0.35) unstable; urgency=medium
+
+  * chore: remove Depends="pbis-open"
+  * sync: from linuxdeepin/dde-session-shell
+  * sync: from linuxdeepin/dde-session-shell
+
+ -- YeShanShan <yeshanshan@uniontech.com>  Tue, 29 Apr 2025 15:20:55 +0800
+
+dde-session-shell (6.0.34) unstable; urgency=medium
+
+  * sync: from linuxdeepin/dde-session-shell (#406)
+
+ -- zhaoyingzhen <zhaoyingzhen@uniontech.com>  Thu, 17 Apr 2025 17:18:35 +0800
+
+dde-session-shell (6.0.33) unstable; urgency=medium
+
+  * chore: Synchronize to 107x (#402)
+  * chore: sync base dde-session-shell repo (#404)
+
+ -- zhaoyingzhen <zhaoyingzhen@uniontech.com>  Thu, 10 Apr 2025 14:13:15 +0800
+
+dde-session-shell (6.0.32) unstable; urgency=medium
+
+  * chore: remove startdde dependency
+
+ -- fuleyi <fuleyi@uniontech.com>  Wed, 02 Apr 2025 11:28:22 +0800
+
+dde-session-shell (6.0.31) unstable; urgency=medium
+
+  * fix: lock window just show background widget (#400)
+
+ -- YeShanShan <yeshanshan@uniontech.com>  Thu, 27 Mar 2025 17:50:04 +0800
+
+dde-session-shell (6.0.30) unstable; urgency=medium
+
+  * fix: Unable to open control center
+  * fix: password lineEdit can copy or cut (#398)
+
+ -- zhaoyingzhen <zhaoyingzhen@uniontech.com>  Fri, 21 Mar 2025 10:12:01 +0800
+
+dde-session-shell (6.0.29) unstable; urgency=medium
+
+  * feat: add systemReboot config
+
+ -- zhangkun <zhangkun2@uniontech.com>  Thu, 27 Feb 2025 21:59:07 +0800
+
+dde-session-shell (6.0.28) unstable; urgency=medium
+
+  * fix: multiple screens, has lock screen widget is not the right size
+
+ -- Deepin Packages Builder <packages@deepin.org>  Thu, 20 Feb 2025 15:13:05 +0800
+
+dde-session-shell (6.0.27) unstable; urgency=medium
+
+  * chore: adapt to Qt6.
+
+ -- Deepin Packages Builder <packages@deepin.org>  Thu, 23 Jan 2025 16:38:47 +0800
+
+dde-session-shell (6.0.26) unstable; urgency=medium
+
+  * UNRELEASED
+
+ -- Deepin Packages Builder <packages@deepin.org>  Thu, 09 Jan 2025 16:07:47 +0800
+
+dde-session-shell (6.0.25) unstable; urgency=medium
+
+  * fix: turning off 'Unlocking is required to wake up the computer' does not work
+  * fix: Time text changes with time zone
+
+ -- zsien <quezhiyong@deepin.org>  Fri, 29 Nov 2024 15:36:13 +0800
+
+dde-session-shell (6.0.24) unstable; urgency=medium
+
+  * release 6.0.24
+
+ -- Zhang Kun <zhangkun2@uniontech.com>  Thu, 21 Nov 2024 14:46:11 +0800
+
+dde-session-shell (6.0.23) unstable; urgency=medium
+
+  * fix: https://pms.uniontech.com/bug-view-277209.html
+  * fix: https://pms.uniontech.com/bug-view-279953.html
+
+ -- Zhang Kun <zhangkun2@uniontech.com>  Fri, 25 Oct 2024 17:51:45 +0800
+
+dde-session-shell (6.0.22) unstable; urgency=medium
+
+  * feat: Expose the Visible property of lockFront in DBus interface (#378)
+
+ -- Yutao Meng <mengyutao@deepin.org>  Wed, 25 Sep 2024 16:44:54 +0800
+
+dde-session-shell (6.0.21) unstable; urgency=medium
+
+  * fix: 修复字体字号为20的时候锁屏界面切换用户列表文字被遮挡的问题
+  * fix: incorrect scaling of greeter interface on first login
+
+ -- xionglinlin <xionglinlin@uniontech.com>  Wed, 19 Jun 2024 14:34:01 +0800
+
+dde-session-shell (6.0.20) unstable; urgency=medium
+
+  * fix: greeter unable to start(Issue: https://github.com/linuxdeepin/developer-center/issues/8681)
+
+ -- Zhang Kun <zhangkun2@uniontech.com>  Tue, 21 May 2024 15:02:26 +0800
+
+dde-session-shell (6.0.19) unstable; urgency=medium
+
+  * launch system-monitor by am dbus
+
+ -- rewine <luhongxu@deepin.org>  Wed, 08 May 2024 18:24:15 +0800
+
+dde-session-shell (6.0.18) unstable; urgency=medium
+
+  * chore: lock button focus policy tweak(Issue: https://github.com/linuxdeepin/developer-center/issues/6876)
+  * fix: can't login after recreating user(Issue: #6512)
+  * fix: content margin for user list(Issue: https://github.com/linuxdeepin/developer-center/issues/5704)
+  * fix: password level hint not visible(Issue: https://github.com/linuxdeepin/developer-center/issues/5588)(Influence: https://github.com/linuxdeepin/dde-session-shell/issues/302)
+  * fix: alert and hint disappear when hide(Issue: https://github.com/linuxdeepin/developer-center/issues/5622)
+
+ -- Yixue Wang <wangyixue@deepin.org>  Fri, 22 Mar 2024 15:45:49 +0800
+
+dde-session-shell (6.0.17) unstable; urgency=medium
+
+  * fix: trayWidget shouldn't acquire focus
+  * fix: add runtime dependency `onboard` for dde-session-shell
+
+ -- YuMing He <heyuming@deepin.org>  Tue, 30 Jan 2024 10:17:50 +0800
+
+dde-session-shell (6.0.16) unstable; urgency=medium
+
+  * fix: switch tty can not lock screen
+  * fix: default locale for time
+  * fix: no translation for time in greeter
+
+ -- dengbo <dengbo@deepin.org>  Thu, 25 Jan 2024 09:18:05 +0800
+
+dde-session-shell (6.0.15) unstable; urgency=medium
+
+  * fix: greeter edition name show error with locale change
+  * fix: do not use oldam to invoke dbus server
+
+ -- chenhongtao <chenhongtao@deepin.org>  Fri, 05 Jan 2024 14:33:58 +0800
+
+dde-session-shell (6.0.14) unstable; urgency=medium
+
+  * fix: start for a long time because of trying to invoke am
+
+ -- chenhongtao <chenhongtao@deepin.org>  Mon, 26 Nov 2023 16:32:52 +0800
+
+dde-session-shell (6.0.13) unstable; urgency=medium
+
+  * chore: Adapt time format feature(Issue: #5902)
+
+ -- Deepin Packages Builder <packages@deepin.org>  Thu, 26 Oct 2023 17:19:19 +0800
+
+dde-session-shell (6.0.12) unstable; urgency=medium
+
+  * feat: support no password unlock
+
+ -- chenhongtao <chenhongtao@deepin.org>  Thu, 19 Oct 2023 10:31:18 +0800
+
+dde-session-shell (6.0.11) unstable; urgency=medium
+
+  * Release 6.0.11
+
+ -- Yixue Wang <wangyixue@deepin.org>  Thu, 07 Sep 2023 11:05:13 +0800
+
+dde-session-shell (6.0.10) unstable; urgency=medium
+
+  * feat: use a special pam module
+  * chore(CI): correct source name and depends
+  * fix: qdbusxml2cpp-fix not found
+  * feat: add toggle password button
+  * chore: Sync by https://github.com/linuxdeepin/.github/commit/559e91167d4919644f37bbcf123eb0651c1528ea(Influence: none)
+  * chore(CI): Update obs tag build workflow
+
+ -- Yixue Wang <wangyixue@deepin.org>  Mon, 14 Aug 2023 11:22:34 +0800
+
+dde-session-shell (6.0.9) unstable; urgency=medium
+
+  * feat: use configure_file set path in DdeSessionShellConfig.cmake
+  * fix: incorrect position of auth widget(Issue: https://github.com/linuxdeepin/developer-center/issues/4184)
+  * fix: incorrect position and size
+  * fix: shadow error of tips widget(Issue: https://github.com/linuxdeepin/developer-center/issues/4298)
+
+ -- wangyixue <wangyixue@deepin.org>  Fri, 12 May 2023 16:25:15 +0800
+
+dde-session-shell (6.0.8) unstable; urgency=medium
+
+  * fix: aliasing of user avatar(Issue: https://github.com/linuxdeepin/developer-center/issues/3911)
+  * fix: remove unnecessary margin in mediawidget(Issue: https://github.com/linuxdeepin/dtk/issues/24)
+
+ -- wangyixue <wangyixue@deepin.org>  Tue, 18 Apr 2023 09:57:34 +0800
+
+dde-session-shell (6.0.7) unstable; urgency=medium
+
+  * fix: second click of network won't close
+  * feat: add module path debug mode
+  * fix: popup doesn't reset parent
+  * fix: continue load plugin if not init
+  * fix: wrong text width for painting
+  * fix: user popup list doesn't update locale
+  * fix: acquiring logged in users failed
+  * fix: black rectangular background of popup
+  * fix(greeter): remove delay for startSessionSync
+  * fix: display error of user type
+  * fix: archlinux build ci
+  * fix: dependencies on archlinux
+  * feat: add archlinux build
+
+ -- wangyixue <wangyixue@uniontech.com>  Thu, 30 Mar 2023 14:46:12 +0800
+
+dde-session-shell (6.0.6) unstable; urgency=medium
+
+  [ TagBuilder ]
+  * fix: 暂时屏蔽UnionID重置密码功能(Bug: 182925)(Influence: 通过UniondID重置密码)
+
+ -- zhaoyingzhen <zhaoyingzhen@uniontech.com>  Fri, 13 Jan 2023 10:23:19 +0800
+
+dde-session-shell (6.0.5.2) unstable; urgency=medium
 
   [ Deepin Packages Builder ]
-  * fix: 修复拔掉显示屏再接入后，“启动系统监视器”功能按钮消失的问题(Bug: 203827)(Influence: 系统监视器按钮显示状态)
-  * fix: 修复华为指纹键盘热插拔无反应的问题(Bug: 201385)(Influence: 指纹热插拔)
-  * fix: 禁用网络驱动后隐藏锁屏和greeter上网络插2(Bug: 203795)(Influence: 禁用网络隐藏图标)
-  * fix: 在登录时不需要grab键盘并且一直激活界面，避免第三方验证插件界面上的输入(Bug: 202861)(Influence: 第三方验证插件正常输入并验证成功后直接登录系统)
-  * fix: 将common-auth中内容修改为第三方pam模块，第一次锁屏后无提示(Bug: 198605)(Influence: 将common-auth中内容修改为第三方pam模块，第一次锁屏界面展示)
+  * Revert "Revert "feat: 社区版屏蔽显示协议切换入口""(Task: 236183)
 
- -- Deepin Packages Builder <packages@deepin.org>  Mon, 12 Jun 2023 14:58:06 +0800
+ -- caixiangrong <caixiangrong@uniontech.com>  Wed, 11 Jan 2023 12:05:22 +0800
 
-dde-session-shell (5.6.11.3) unstable; urgency=medium
+dde-session-shell (6.0.5.1) unstable; urgency=medium
 
-  [ Deepin Packages Builder ]
-  * fix: 修复账户锁定情况下频繁刷新提示信息的问题(Task: 270477)(Influence: 账户密码次数超限后锁定，提示信息频繁刷新)
-  * chore: 更新翻译(Task: 270477)(Influence: 文案显示)
-  * fix: 修复无法登录的问题(Task: 270477)(Influence: 修复无法登录的问题)
-  * fix: 修复登录界面未居中的问题(Task: 270477)(Influence: 界面布局)
-  * fix: 修复认证成功后背景未变化为黑色的问题(Task: 270477)(Influence: 认证成功时的体验)
-  * fix: 修复锁屏解锁后，又被拉起锁屏情况(Bug: 200415)(Influence: 锁屏)
-  * fix: 解决登录锁屏界面音频快捷按钮部分显示不全的问题。(Bug: 200781)(Influence: 登录锁屏界面音频widget显示正常。)
+  * UNRELEASED
 
- -- Deepin Packages Builder <packages@deepin.org>  Wed, 07 Jun 2023 17:43:03 +0800
+ -- zhaoyingzhen <zhaoyingzhen@uniontech.com>  Thu, 29 Dec 2022 19:18:07 +0800
 
-dde-session-shell (5.6.11.2) unstable; urgency=medium
+dde-session-shell (6.0.4) unstable; urgency=medium
 
-  [ Deepin Packages Builder ]
-  * fix: 修复锁屏界面鼠标hover到网络图标上，tips位置异常的问题(Bug: 199429)(Influence: 网络tips位置)
-  * fix: 禁用网络驱动后隐藏锁屏和greeter上网络插(Bug: 200601)(Influence: 锁屏和greeter显示)
-  * fix: 修复锁屏或登录页面先左键点击网络图标再右键单击鼠标，网络图标显示异常的问题(Bug: 201997)(Influence: 网络图标显示)
-  * fix: 解决镜像安装后第一次启动登录界面显示异常的问题。(Bug: 202143)(Influence: 镜像安装（带有缩放的）后，登录界面显示正常。)
-  * fix: 解决锁屏界面上密码认证锁定后切换其他用户再切换回来后其他认证方式又可以切换的问题。(Bug: 202119)(Influence: 密码认证锁定后切换其他用户再切换回来，其他认证方式不可切换。)
-  * chore: 优化capsLock监听线程逻辑(Task: 193971)(Influence: 登录锁屏界面的capsLock状态正常即可)
-  * chore: 删除重复的libdtkcore5-bin依赖(Task: 270025)(Influence: 不涉及)
-  * feat: 登录/锁屏暂不响应紧凑模式(Task: 270299)(Influence: 紧凑模式下登录锁屏界面不变)
+  [ TagBuilder ]
+  * chore: 更新翻译文件(Influence: 无。)
+  * fix: 解决有些情况下关机阻止界面取消后不回到桌面的情况(Bug: 171541)(Influence: 关机阻止界面退出后的显示。)
+  * chore: V23接口改造适配(Task: 207483)(Influence: 无)
+  * feat: 社区版屏蔽显示协议切换入口(Task: 224723)(Influence: 社区版屏蔽显示协议切换入口)
+  * fix: 修复登录界面缩放错误的问题(Bug: 176397)(Influence: 设置缩放后登录界面和桌面的缩放不一致)
 
- -- Deepin Packages Builder <packages@deepin.org>  Fri, 02 Jun 2023 15:58:21 +0800
+ -- zhaoyingzhen <zhaoyingzhen@uniontech.com>  Tue, 13 Dec 2022 19:18:26 +0800
 
-dde-session-shell (5.6.11.1) unstable; urgency=medium
+dde-session-shell (6.0.3) unstable; urgency=medium
 
   [ Deepin Packages Builder ]
-  * fix: 修复网络面板和网络图标右键菜单面板可同时打开的问题(Bug: 200365)(Influence: 网络面板和菜单显示)
-  * chore: 更新翻译(Task: 267299)(Influence: 更新相关翻译)
-  * feat: 增加轻量版的greeter(Task: 251417)(Influence: 新功能，仅具备密码登录)
-  * fix: 截图时无法锁屏(Bug: 199017)(Influence: 正常情况时、截图时、单屏&多屏的场景)
-  * fix: 修复在关机界面络面板回连也会弹出的问题(Task: 267681)(Influence: 网络面板弹窗)
-  * fix: 系统更新图标合规(Task: 267459)(Influence: 锁屏更新界面图标合规替换)
-  * fix: 用户登录界面UI间距不符合设计(Bug: 194335)(Influence: 登录界面、切换用户页面UI间距)
-  * fix: 密码框内密码视觉左右未居中(Bug: 197071)(Influence: 密码输入框UI效果)
-  * fix: 修复扩展模式下网络面板位置异常的问题(Bug: 201107)(Influence: 扩展模式下网络面板的位置)
-  * fix: 处理模态更新tty切换场景(Bug: 201267)(Influence: tty切换)
-  * fix: 修复W525登录界面网络面板位置异常的问题(Bug: 201437)(Influence: 网络回连后面板位置)
-  * fix: 解决锁屏下密码认证被锁定后仍然可以切换其他认证方式的问题。(Bug: 201449)(Influence: 密码认证被锁定后不可切换其他认证。)
-  * fix: 解决插拔屏幕锁屏崩溃的问题。(Bug: 201311)(Influence: 插拔显示器，锁屏显示正常。)
+  * fix: 修复修改密码提示异常的问题(Bug: 141575)(Influence: 修改密码功能)
+  * chore: 更新changelog(Task: 160471)(Influence: 版本号)
+  * fix: 修复锁屏界面输入正确密码后会再次进入锁屏界面的问题。(Bug: 149269)(Influence: 无)
+  * feat: 修改登录锁屏右下角切换用户形式为用户列表。(Task: 124693)(Influence: 登录锁屏右下角切换用户按钮功能，以及切换用户。)
+  * feat: 修改登录锁屏右下角功能按鈕弹框为圆角。(Task: 179023)(Influence: 登录锁屏右下角功能按钮弹窗及相应功能。)
+  * chore: 同步V23 deepin-daemon 服务名称修改(Influence: 登录锁屏全量功能)
+  * fix: 修复登录锁屏出现多一个账户的问题。(Bug: 157241)(Influence: 无影响。)
+  * fix: 修复登录锁屏点击切换用户按钮后，通过键盘上下键可以移动无选中显示和回车无效的问题。(Bug: 154309)(Influence: 无影响。)
+  * fix: 修复登录锁屏切换用户列表鼠标hover和键盘上下键多个item都有选中背景的问题。(Bug: 162253)(Influence: 无影响。)
+  * chore: 修改部分英文提示语及配置文件(Influence: 登录锁屏界面文案显示。)
+  * chore: 更新翻译文件(Influence: 无。)
 
- -- Deepin Packages Builder <packages@deepin.org>  Thu, 25 May 2023 14:19:23 +0800
+ -- baodi <baodi@uniontech.com>  Wed, 19 Oct 2022 11:47:05 +0800
 
-dde-session-shell (5.6.10.2) unstable; urgency=medium
+dde-session-shell (6.0.2) unstable; urgency=medium
 
-  [ Deepin Packages Builder ]
-  * feat: 更新时切换session被激活不创建认证(Task: 253837)(Influence: 来回切换用户、更新时切换用户)
-  * fix: 安装更新卡在50%(Bug: 198691)(Influence: 控制中心更新失败时进行模态更新)
-  * fix: 修复S3/S4通过指纹唤醒后，概率性出现指纹不响应问题(Bug: 177695, 174585)(Influence: S3指纹唤醒)
-  * fix: 锁屏/登录界面切换用户异常(Bug: 183619)(Influence: 登录/锁屏界面切换用户)
-  * chron: 增加日志，方便后续跟踪问题(Bug: 191983)(Influence: 增加日志无影响)
-  * fix: 修复登录界面显示认证类型错误的问题(Bug: 190693)(Influence: 华为klv-未接入指纹设备-最近一次使用人脸认证-注销或重启，登录选项显示最近一次的方式)
-  * fix: 关机页面“启动系统监视器”Label未有设置字体大小(Influence: 优化电源关机页面,系统显示器按钮的显示)
-  * chore: 社区编译问题(Influence: 无)
-  * fix: 修复系统修改分辨率后注销登录界面显示的问题。(Bug: 184943)(Influence: 系统修改分辨率后登录界面显示。)
-  * fix: 修复系统修改分辨率和缩放后注销登录界面显示的问题。(Bug: 184943)(Influence: 系统修改分辨率后登录界面显示。)
-  * chore: 删除deepin-greeter-wayland包(Task: 251417)(Influence: dde-session-shell、deepin-greeter-wayland、uos-hw-config、dde-wayland-config无序安装不会导致登录界面黑屏)
-  * fix: 修复系统安装完成优化配置时，及注销/关机/重启/登录过程中，出现代码行(提示+低概率+常用功能)(Bug: 190421)(Influence: greeter登录认证成功后处理流程)
-  * chore: 解耦(Task: 251417)(Influence: 无)
-  * fix: 解决preinst脚本报错问题(Task: 251417)(Influence: dde-session-shell、deepin-greeter-wayland、uos-hw-config、dde-wayland-config无序安装不会导致登录界面黑屏)
-  * fix: 修复greet启动耗时过长问题(Bug: 178279)(Influence: 指纹,登录)
-  * fix: 修改root禁用时，创建管理员帐户后，无法图形化界面进入系统问题(Bug: 194539)(Influence: 服务器版-安装后进入图形界面，等熄屏后唤醒，用户正常)
-  * fix: 修复帐户密码过期后,再登录界面使用指纹登录后,在修改密码界面再切换其它帐户会失败问题(Bug: 197255)(Influence: 账户过期,登陆,锁屏)
-  * fix: 有更新失败job时更新界面异常(Bug: 198691)(Influence: 控制中心更新失败后进入模态界面更新)
-  * fix: 解决屏幕键盘显示异常问题(Bug: 199415)(Influence: 屏幕键盘)
+  [ TagBuilder ]
+  * fix: 修复wayland环境下自动待机唤醒后锁屏界面解锁后会切换到登陆界面的问题。(Bug: 143619)(Influence: 登录锁屏界面虚拟键盘的显示。)
+  * fix: 修复登陆框在有无生物认证的情况下头像高度不一致的情况(Bug: 141905)(Influence: 界面显示)
+  * fix: 修复密码框部分情况下抖动的问题(Bug: 142343)(Influence: 密码框抖动)
+  * chore: 默认允许切换wayland。(Task: 156593)(Influence: 登录界面显示可切换wayland按钮。)
+  * fix: 修复锁屏界面切换用户被切换的用户仍创建认证的问题。(Bug: 141817)(Influence: 锁屏切换用户，被切用户占用认证（如占用指纹，导致切到另一用户指纹提示被占用）)
+  * fix: 修复重置密码界面锁定图标概率性显示边框的问题(Task: 112769)(Influence: 界面显示)
+  * fix: 修复密码框部分情况下抖动的问题(Bug: 142343)(Influence: 密码框抖动)
+  * fix: 修复系统自动待机唤醒直接进入桌面后按物理电源键没有响应的问题。(Bug: 142141)(Influence: 锁屏状态错误，导致其他读应用取状态错误。)
+  * feat: recompile(Influence: recompile)
+  * chore: openssl依赖修改(Task: 164647)(Influence: 登录认证)
+  * fix: 重置密码程序启动并连接成功时锁屏界面才释放独占键盘(Bug: 143503)(Influence: 重置密码过程中按快捷键不会切走锁屏)
+  * fix: 修复重置密码后进入桌面弹keyring弹窗的问题(Bug: 141575)(Influence: keyring弹窗)
 
- -- Deepin Packages Builder <packages@deepin.org>  Fri, 12 May 2023 13:40:19 +0800
+ -- caixiangrong <caixiangrong@uniontech.com>  Mon, 25 Jul 2022 14:16:38 +0800
 
-dde-session-shell (5.6.10) unstable; urgency=medium
+dde-session-shell (6.0.1) unstable; urgency=medium
 
-  [ Deepin Packages Builder ]
-  * feat: 密码过期后密码权限的修改(Task: 23625)(Influence: 密码修改权限)
-  * fix: 修复KLV在登录界面会先黑一下的问题(Bug: 182579)(Influence: 登录界面分辨率)
-  * fix: 切换用户后无法验证(Bug: 181413)(Influence: 登录认证)
-  * fix: 修复切换字体后，电源界面字体注销后才生效的问题(Bug: 183249)(Influence: 关机界面字体)
-  * refactor:  优化多屏显示内容的逻辑(Task: 189323)(Influence: 多屏显示、插拔、休眠、待机唤醒等)
-  * chore: 整理代码(Influence: 无。)
-  * fix: 开启缩放后界面显示异常(Task: 189323)(Influence: 缩放后多屏场景)
-  * fix: 进行休眠前再判断一次是否可以休眠(Bug: 174629)(Influence: 休眠)
-  * fix: 修复密钥环弹出后锁屏无法输入密码的问题(Task: 240619)(Influence: 锁屏)
-  * fix: 在构建LockWorker和GreeterWorker时需要先初始化m_gsettings(Bug: 185359)(Influence: 设置配置项后能正常屏蔽切换用户按钮)
-  * fix: 修复klv仅外接屏显示时重启，当界面出现鼠标立即拔掉外接屏后greeter崩溃的问题(Bug: 183947)(Influence: 登录界面)
-  * chore: 更新翻译(Task: 23625)(Influence: 翻译)
-  * fix: 密码过期登录界面异常(Task: 189323)(Influence: 密码过期后登录)
-  * fix: 取消密码弹窗后输入正确密码黑屏(Task: 242205)(Influence: 登录/锁屏界面重置密码)
-  * fix: 解决锁屏失败显示错误的问题(Bug: 177225)(Influence: 任务栏右键菜单，自动锁屏，是否显示锁屏失败。)
-  * chore: 忽略lintian报错(Task: 243489)(Influence: 不涉及)
-  * feat: 指纹热插拔前端适配(Task: 212961)(Influence: 指纹插拔)
-  * chore: 不推荐依赖dde-network-dialog(Task: 236131)(Influence: 安装dde-session-shell不推荐安装dde-network-dialog)
-  * feat: 中广核全屏定制shell功能合入1060主线(Task: 241093)(Influence: 登陆锁屏 插件)
-  * feat: 字体大小和用户列表宽度配置(Task: 234311)(Influence: 登录、锁屏界面字体大小)
-  * fix: 网络面板显示逻辑由登录和锁屏控制(Bug: 185993, 185983)(Influence: 网络面板)
-  * feat: 添加更新功能(Task: 234885)(Influence: 锁屏、更新)
-  * fix: 删除测试代码(Task: 89814)(Influence: 无)
-  * fix: 修复升级dde-sessionshell后，点击网络图标崩溃的问题(Task: 245417)(Influence: 点击网络图标)
-  * fix: 调节系统缩放为1.25,修改系统分辨率后，注销系统，登陆界面显示不全(Bug: 185945)(Influence: 开缩放后多屏界面显示)
-  * fix: 登录界面显示异常(Bug: 187587)(Influence: 登录界面,特别是华为设备)
-  * fix: 华为设备开启无密码登录后登录/锁屏显示异常(Bug: 188163)(Influence: 无密码登录 & 登录锁屏)
-  * feat: 优化进度条显示(Task: 246199)(Influence: 备份安装的进度条)
-  * fix: 更新时不显示OSD(Bug: 188211)(Influence: OSD提示)
-  * fix: 处理切换tty后出现的错误(Bug: 188459)(Influence: 切换tty的场景)
-  * fix: 解决用户界面多账户区域无焦点问题(Bug: 188153)
-  * fix: 解决域管后台重置密码重启登陆异常的问题。(Bug: 182281)(Influence: 无。)
-  * fix: 修复多屏下关机和切用户界面，在从tty切回时，界面下移的问题(Bug: 188537)(Influence: 关机界面)
-  * fix: 设置OSD的属性失败(Bug: 188211)(Influence: OSD提示)
-  * fix: 更新界面多出一个空白按钮(Bug: 188797)(Influence: 出现dpkg interrupt错误的场景)
-  * fix: 修复创建同名用户后，用户信息未更新的问题(Bug: 189289)(Influence: 创建同名用户)
-  * feat: 添加更新动效(Task: 245929)(Influence: 更新界面)
-  * chore: 优化设置当前认证方式代码。(Task: 249507)(Influence: 当前认证方式。)
-  * fix: 修复登录界面待机休眠唤醒后指纹识别不可用的问题。(Task: 177547)(Influence: 登录和锁屏待机休眠唤醒后系统指纹认证。)
-  * chore: 代码走查，优化日志输出(Task: 250177)(Influence: 无)
-  * fix: 修复锁屏界面右键网路菜单打开和关闭网络，通知消息透明的问题(Task: 245411)(Influence: 锁屏通知消息)
-  * fix: 修复开启紧凑模式，锁屏界面的密码提示文案位置偏上的问题(Bug: 186981)(Influence: 紧凑模式下锁屏提示文案)
-  * fix: 修复密码过期提示文案无法实时变化的问题(Bug: 187353)(Influence: 密码过期提示)
-  * chore: 可视化输出认证类型和认证状态(Task: 250177)(Influence: 务功能性影响)
-  * fix:  修复锁屏/登录界面点击网络面板连接网络时，网络面板隐藏的问题(Task: 250917)(Influence: 登录/锁屏连接网络)
-  * fix: 修复仅hdmi显示场景下重启或注销后无登录界面的问题(Bug: 189309)
-  * fix: 修复网络面板点击网络名称时，不显示密码框的问题(Task: 251379)(Influence: 网络面板)
-  * fix: 修复按两次物理电源键，进入锁屏界面，按物理电源键，没有响应的问题(Bug: 191375)(Influence: 连续按两次电源键后锁屏)
-  * fix: 更新时设置Locked状态(Bug: 190873)(Influence: 更新时截图)
-  * fix: 发起了两次lightdm认证(Task: 251129)(Influence: 优化登录的逻辑，能正常登录即可)
-  * fix: 华为登录界面用户头像偏上(Bug: 183945)(Influence: 登录界面UI布局高度（华为和非华为）)
-  * fix: 全屏托管插件存在时才开启认证(Task: 252657)(Influence: 全屏托管插件认证)
-  * fix: 登陆界面鼠标扫过网络按键,导致密码框失去焦点(Bug: 188549)(Influence: 登陆界面)
-  * fix: 解决切换TTY锁屏登录界面内容下移的问题(Bug: 191787)(Influence: 锁屏/登录界面显示)
-  * chore: 简化setAuthType代码结构(Task: 250177)(Influence: 无功能影响)
-  * chore: 统一dconfig使用方式(Task: 252785)(Influence: 代码优化，无功能性影响)
-  * fix: 修复登陆界面网络的hover tips展示有锯齿形状(Bug: 191677)(Influence: dde-session-shell 网络tooltips)
-  * fix: 解决登陆/锁屏界面的网络图标显示异常(Bug: 191681)(Influence: 登录锁屏 网络图标)
-  * feat: 将greeter的wayland配置文件使用uos-hw-config 配置override值(Task: 196637)(Influence: 华为机器正常进入桌面即可)
-  * fix: 修复网络面板显示在关机界面之上的问题(Task: 256005)(Influence: 关机界面Locked属性)
-  * fix: 修复关机界面点关机或重启需要输入密码的问题(Bug: 195361)(Influence: 关节界面点击关机或者重启按钮)
-  * fix: 更新系统监视器按键ui(Bug: 194249)(Influence: 系统监视器按键ui)
-  * fix: 切换用户异常(Bug: 195589)(Influence: 登录界面切换用户)
-  * fix: 切换用户后登录界面崩溃(Bug: 195581)(Influence: 录入生物认证后登录界面切换用户)
-  * fix: 修复锁屏启动的时候拉取了一键登录的问题。(Bug: 194147)(Influence: 重启后立即锁屏无一键登录功能。)
-  * fix: 用户调用接口直接升级(Bug: 197029)(Influence: 控制中心或者电源按钮右键菜单点击更新并关机或更新并重启按钮)
-  * fix: 取消更新后再打开关机界面直接进入了更新界面(Bug: 197029)(Influence: 取消更新后再次进入关机或者锁屏界面)
-  * fix: 修复KLV仅外接屏显示时，插拔显示器锁屏显示不全的问题(Bug: 193653)(Influence: 插拔显示器)
-  * fix: 修复KLV外接屏旋转90度后，未显示全屏的问题(Bug: 193027)(Influence: KLV外接屏幕旋转90度)
-  * fix: 修复双屏复制切换到仅eDP屏显示时进行锁屏，锁屏界面显示异常的问题(Bug: 198029)(Influence: 仅eDP显示锁屏)
-  * fix: 更新时插入屏幕，界面切换到了关机界面(Bug: 193977)(Influence: 更新时插拔屏幕)
-  * fix: 更新翻译(Task: 263147)(Influence: 模态更新页面的翻译)
-  * fix: 修复扩展屏幕仅外屏显示模式下待机，拔出外接显示器后唤醒显示黑屏的问题。(Bug: 195507)(Influence: 待机唤醒，锁屏正常显示。)
+  * release 6.0.1
 
- -- Deepin Packages Builder <packages@deepin.org>  Sat, 06 May 2023 11:21:13 +0800
+ --  fanpengcheng <fanpengcheng@uniontech.com>  Tue, 21 Jun 2022 16:26:58 +0800
 
-dde-session-shell (5.6.4) unstable; urgency=low
+dde-session-shell (6.0.0.1) unstable; urgency=medium
 
-  * bump version to 5.6.4
+  * release 6.0.0.1
 
- -- lichangze <lichangze@uniontech.com>  Mon, 9 Jan 2023 16:20:17 +0000
+ --  <songwentao@uniontech.com>  Thu, 2 Jun 2022 09:54:15 +0800
+
+dde-session-shell (6.0.0.0) unstable; urgency=medium
+
+  * release 6.0.0.0
+
+ --  <lvpeilong@uniontech.com>  Tue, 30 May 2022 18:00:15 +0800
 
 dde-session-shell (0.0.0) unstable; urgency=medium
 
