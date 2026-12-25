@@ -380,50 +380,50 @@
     </message>
     <message>
         <source>Changing password...</source>
-        <translation type="unfinished"/>
+        <translation>Es canvia la contrasenya...</translation>
     </message>
 </context>
 <context>
     <name>LockPasswordChangeWidget</name>
     <message>
         <source>Please enter the old password.</source>
-        <translation type="unfinished"/>
+        <translation>Si us plau, escriviu la contrasenya antiga.</translation>
     </message>
     <message>
         <source>Please enter the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Si us plau, escriviu la contrasenya nova.</translation>
     </message>
     <message>
         <source>Confirm the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Confirmeu la contrasenya nova.</translation>
     </message>
     <message>
         <source>Password Hint(optional)</source>
-        <translation type="unfinished"/>
+        <translation>Suggeriment de contrasenya (opcional)</translation>
     </message>
     <message>
         <source>Cancel</source>
-        <translation type="unfinished"/>
+        <translation>Cancel·la</translation>
     </message>
     <message>
         <source>Save</source>
-        <translation type="unfinished"/>
+        <translation>Desa</translation>
     </message>
     <message>
         <source>Unlock</source>
-        <translation type="unfinished"/>
+        <translation>Desbloca</translation>
     </message>
     <message>
         <source>Checking password expiration...</source>
-        <translation type="unfinished"/>
+        <translation>Es comprova la caducitat de la contrasenya...</translation>
     </message>
     <message>
         <source>Changing password...</source>
-        <translation type="unfinished"/>
+        <translation>Es canvia la contrasenya...</translation>
     </message>
     <message>
         <source>Password expired. Please change it.</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya ha caducat. Si us plau, canvieu-la.</translation>
     </message>
     <message>
         <source>Password must have at least %1 characters</source>
