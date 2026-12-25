@@ -257,11 +257,11 @@
     </message>
     <message>
         <source>Use English letters, numbers, half-width symbols and spaces for the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Useu lletres angleses, números, símbols d&apos;amplada estàndard i espais per a la contrasenya nova.</translation>
     </message>
     <message>
         <source>The hint is visible to all users. Do not include the password here.</source>
-        <translation type="unfinished"/>
+        <translation>La pista és visible per a tots els usuaris. No inclogueu aquí la contrasenya.</translation>
     </message>
 </context>
 <context>
@@ -276,15 +276,15 @@
     </message>
     <message>
         <source>Password change failed. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>El canvi de contrasenya ha fallat. Si us plau, torneu-ho a intentar.</translation>
     </message>
     <message>
         <source>Failed to sign out other sessions</source>
-        <translation type="unfinished"/>
+        <translation>No s&apos;han pogut tancar les altres sessions.</translation>
     </message>
     <message>
         <source>Session sign-out timed out. Please retry.</source>
-        <translation type="unfinished"/>
+        <translation>La sessió ha caducat durant el tancament. Si us plau, torneu-ho a intentar.</translation>
     </message>
 </context>
 <context>
