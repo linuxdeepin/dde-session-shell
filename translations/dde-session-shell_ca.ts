@@ -336,31 +336,31 @@
     </message>
     <message>
         <source>The password cannot be empty or contain a line break.</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya no es pot deixar en blanc ni contenir un salt de línia.</translation>
     </message>
     <message>
         <source>The two password inputs are inconsistent.</source>
-        <translation type="unfinished"/>
+        <translation>Els dos camps de contrasenya no coincideixen.</translation>
     </message>
     <message>
         <source>The hint is visible to all users. Do not include the password here.</source>
-        <translation type="unfinished"/>
+        <translation>La pista és visible per a tots els usuaris. No inclogueu aquí la contrasenya.</translation>
     </message>
     <message>
         <source>Use English letters, numbers, half-width symbols and spaces for the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Useu lletres angleses, números, símbols d&apos;amplada estàndard i espais per a la contrasenya nova.</translation>
     </message>
     <message>
         <source>New password must differ from the current password</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya nova ha de ser diferent de l&apos;actual.</translation>
     </message>
     <message>
         <source>Password change failed. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>El canvi de contrasenya ha fallat. Si us plau, torneu-ho a intentar.</translation>
     </message>
     <message>
         <source>Unable to run the password change process. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>No s&apos;ha pogut executar el procés de canvi de contrasenya. Si us plau, torneu-ho a intentar.</translation>
     </message>
     <message>
         <source>Checking password expiration...</source>
