@@ -25,7 +25,7 @@ Build-Depends: debhelper-compat (=12), pkg-config,
  libssl-dev,
  libdeepin-pw-check-dev,
 Standards-Version: 3.9.4
-Homepage: https://github.com/linuxdeepin/dde-session-shell-snipe
+Homepage: https://github.com/linuxdeepin/dde-session-shell
 
 Package: dde-session-shell
 Architecture: any
