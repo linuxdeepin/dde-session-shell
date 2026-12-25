@@ -455,15 +455,15 @@
     </message>
     <message>
         <source>The two password inputs are inconsistent.</source>
-        <translation type="unfinished"/>
+        <translation>Els dos camps de contrasenya no coincideixen.</translation>
     </message>
     <message>
         <source>New password must differ from the current password</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya nova ha de ser diferent de l&apos;actual.</translation>
     </message>
     <message>
         <source>The hint is visible to all users. Do not include the password here.</source>
-        <translation type="unfinished"/>
+        <translation>La pista és visible per a tots els usuaris. No inclogueu aquí la contrasenya.</translation>
     </message>
 </context>
 <context>
@@ -478,7 +478,7 @@
     </message>
     <message>
         <source>Unable to verify the current account for password change.</source>
-        <translation type="unfinished"/>
+        <translation>No s&apos;ha pogut verificar el compte actual per al canvi de contrasenya.</translation>
     </message>
 </context>
 <context>
