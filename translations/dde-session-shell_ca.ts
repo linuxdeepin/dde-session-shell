@@ -427,31 +427,31 @@
     </message>
     <message>
         <source>Password must have at least %1 characters</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya ha de tenir com a mínim %1 caràcters.</translation>
     </message>
     <message>
         <source>Password must be no more than %1 characters</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya no ha de tenir més de %1 caràcters.</translation>
     </message>
     <message>
         <source>Use English letters, numbers, half-width symbols and spaces for the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Useu lletres angleses, números, símbols d&apos;amplada estàndard i espais per a la contrasenya nova.</translation>
     </message>
     <message>
         <source>The password should differ from the username</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya hauria de diferir del nom d&apos;usuari.</translation>
     </message>
     <message>
         <source>Password must contain at least %1 types of characters</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya ha de tenir almenys %1 tipus de caràcters.</translation>
     </message>
     <message>
         <source>Password does not meet the local password rules.</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya no compleix les regles locals de les contrasenyes.</translation>
     </message>
     <message>
         <source>Password cannot be empty</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya no es pot deixar en blanc.</translation>
     </message>
     <message>
         <source>The two password inputs are inconsistent.</source>
