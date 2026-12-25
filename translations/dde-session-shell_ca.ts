@@ -320,11 +320,11 @@
     <name>LockPasswordChange</name>
     <message>
         <source>Password change timed out. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>S&apos;ha esgotat el temps d&apos;espera per canviar la contrasenya. Torneu-ho a intentar.</translation>
     </message>
     <message>
         <source>Unable to check password expiration. Please authenticate again.</source>
-        <translation type="unfinished"/>
+        <translation>No es pot comprovar la caducitat de la contrasenya. Si us plau, torneu a autenticar-vos.</translation>
     </message>
     <message>
         <source>A password expiration check is still running. Please try again shortly.</source>
