@@ -241,27 +241,27 @@
     <name>GreeterPasswordChange</name>
     <message>
         <source>Password change failed. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>El canvi de contrasenya ha fallat. Si us plau, torneu-ho a intentar.</translation>
     </message>
     <message>
         <source>Password cannot be empty</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya no es pot deixar en blanc.</translation>
     </message>
     <message>
         <source>The two password inputs are inconsistent.</source>
-        <translation type="unfinished"/>
+        <translation>Els dos camps de contrasenya no coincideixen.</translation>
     </message>
     <message>
         <source>New password must differ from the current password</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya nova ha de ser diferent de l&apos;actual.</translation>
     </message>
     <message>
         <source>Use English letters, numbers, half-width symbols and spaces for the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Useu lletres angleses, números, símbols d&apos;amplada estàndard i espais per a la contrasenya nova.</translation>
     </message>
     <message>
         <source>The hint is visible to all users. Do not include the password here.</source>
-        <translation type="unfinished"/>
+        <translation>La pista és visible per a tots els usuaris. No inclogueu aquí la contrasenya.</translation>
     </message>
 </context>
 <context>
@@ -276,15 +276,15 @@
     </message>
     <message>
         <source>Password change failed. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>El canvi de contrasenya ha fallat. Si us plau, torneu-ho a intentar.</translation>
     </message>
     <message>
         <source>Failed to sign out other sessions</source>
-        <translation type="unfinished"/>
+        <translation>No s&apos;han pogut tancar les altres sessions.</translation>
     </message>
     <message>
         <source>Session sign-out timed out. Please retry.</source>
-        <translation type="unfinished"/>
+        <translation>La sessió ha caducat durant el tancament. Si us plau, torneu-ho a intentar.</translation>
     </message>
 </context>
 <context>
@@ -320,150 +320,150 @@
     <name>LockPasswordChange</name>
     <message>
         <source>Password change timed out. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>S&apos;ha esgotat el temps d&apos;espera per canviar la contrasenya. Torneu-ho a intentar.</translation>
     </message>
     <message>
         <source>Unable to check password expiration. Please authenticate again.</source>
-        <translation type="unfinished"/>
+        <translation>No es pot comprovar la caducitat de la contrasenya. Si us plau, torneu a autenticar-vos.</translation>
     </message>
     <message>
         <source>A password expiration check is still running. Please try again shortly.</source>
-        <translation type="unfinished"/>
+        <translation>Encara s&apos;executa una comprovació de caducitat de la contrasenya. Torneu-ho a provar d&apos;aquí a poc.</translation>
     </message>
     <message>
         <source>Unable to check password expiration or account access. Please authenticate again.</source>
-        <translation type="unfinished"/>
+        <translation>No es pot comprovar la caducitat de la contrasenya ni l&apos;accés al compte. Si us plau, torneu a autenticar-vos.</translation>
     </message>
     <message>
         <source>The password cannot be empty or contain a line break.</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya no es pot deixar en blanc ni contenir un salt de línia.</translation>
     </message>
     <message>
         <source>The two password inputs are inconsistent.</source>
-        <translation type="unfinished"/>
+        <translation>Els dos camps de contrasenya no coincideixen.</translation>
     </message>
     <message>
         <source>The hint is visible to all users. Do not include the password here.</source>
-        <translation type="unfinished"/>
+        <translation>La pista és visible per a tots els usuaris. No inclogueu aquí la contrasenya.</translation>
     </message>
     <message>
         <source>Use English letters, numbers, half-width symbols and spaces for the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Useu lletres angleses, números, símbols d&apos;amplada estàndard i espais per a la contrasenya nova.</translation>
     </message>
     <message>
         <source>New password must differ from the current password</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya nova ha de ser diferent de l&apos;actual.</translation>
     </message>
     <message>
         <source>Password change failed. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>El canvi de contrasenya ha fallat. Si us plau, torneu-ho a intentar.</translation>
     </message>
     <message>
         <source>Unable to run the password change process. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>No s&apos;ha pogut executar el procés de canvi de contrasenya. Si us plau, torneu-ho a intentar.</translation>
     </message>
     <message>
         <source>Checking password expiration...</source>
-        <translation type="unfinished"/>
+        <translation>Es comprova la caducitat de la contrasenya...</translation>
     </message>
     <message>
         <source>Please enter the old password.</source>
-        <translation type="unfinished"/>
+        <translation>Si us plau, escriviu la contrasenya antiga.</translation>
     </message>
     <message>
         <source>Please enter the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Si us plau, escriviu la contrasenya nova.</translation>
     </message>
     <message>
         <source>Confirm the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Confirmeu la contrasenya nova.</translation>
     </message>
     <message>
         <source>Changing password...</source>
-        <translation type="unfinished"/>
+        <translation>Es canvia la contrasenya...</translation>
     </message>
 </context>
 <context>
     <name>LockPasswordChangeWidget</name>
     <message>
         <source>Please enter the old password.</source>
-        <translation type="unfinished"/>
+        <translation>Si us plau, escriviu la contrasenya antiga.</translation>
     </message>
     <message>
         <source>Please enter the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Si us plau, escriviu la contrasenya nova.</translation>
     </message>
     <message>
         <source>Confirm the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Confirmeu la contrasenya nova.</translation>
     </message>
     <message>
         <source>Password Hint(optional)</source>
-        <translation type="unfinished"/>
+        <translation>Suggeriment de contrasenya (opcional)</translation>
     </message>
     <message>
         <source>Cancel</source>
-        <translation type="unfinished"/>
+        <translation>Cancel·la</translation>
     </message>
     <message>
         <source>Save</source>
-        <translation type="unfinished"/>
+        <translation>Desa</translation>
     </message>
     <message>
         <source>Unlock</source>
-        <translation type="unfinished"/>
+        <translation>Desbloca</translation>
     </message>
     <message>
         <source>Checking password expiration...</source>
-        <translation type="unfinished"/>
+        <translation>Es comprova la caducitat de la contrasenya...</translation>
     </message>
     <message>
         <source>Changing password...</source>
-        <translation type="unfinished"/>
+        <translation>Es canvia la contrasenya...</translation>
     </message>
     <message>
         <source>Password expired. Please change it.</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya ha caducat. Si us plau, canvieu-la.</translation>
     </message>
     <message>
         <source>Password must have at least %1 characters</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya ha de tenir com a mínim %1 caràcters.</translation>
     </message>
     <message>
         <source>Password must be no more than %1 characters</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya no ha de tenir més de %1 caràcters.</translation>
     </message>
     <message>
         <source>Use English letters, numbers, half-width symbols and spaces for the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Useu lletres angleses, números, símbols d&apos;amplada estàndard i espais per a la contrasenya nova.</translation>
     </message>
     <message>
         <source>The password should differ from the username</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya hauria de diferir del nom d&apos;usuari.</translation>
     </message>
     <message>
         <source>Password must contain at least %1 types of characters</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya ha de tenir almenys %1 tipus de caràcters.</translation>
     </message>
     <message>
         <source>Password does not meet the local password rules.</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya no compleix les regles locals de les contrasenyes.</translation>
     </message>
     <message>
         <source>Password cannot be empty</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya no es pot deixar en blanc.</translation>
     </message>
     <message>
         <source>The two password inputs are inconsistent.</source>
-        <translation type="unfinished"/>
+        <translation>Els dos camps de contrasenya no coincideixen.</translation>
     </message>
     <message>
         <source>New password must differ from the current password</source>
-        <translation type="unfinished"/>
+        <translation>La contrasenya nova ha de ser diferent de l&apos;actual.</translation>
     </message>
     <message>
         <source>The hint is visible to all users. Do not include the password here.</source>
-        <translation type="unfinished"/>
+        <translation>La pista és visible per a tots els usuaris. No inclogueu aquí la contrasenya.</translation>
     </message>
 </context>
 <context>
@@ -478,7 +478,7 @@
     </message>
     <message>
         <source>Unable to verify the current account for password change.</source>
-        <translation type="unfinished"/>
+        <translation>No s&apos;ha pogut verificar el compte actual per al canvi de contrasenya.</translation>
     </message>
 </context>
 <context>
