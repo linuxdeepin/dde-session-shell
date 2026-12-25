@@ -328,11 +328,11 @@
     </message>
     <message>
         <source>A password expiration check is still running. Please try again shortly.</source>
-        <translation type="unfinished"/>
+        <translation>Encara s&apos;executa una comprovació de caducitat de la contrasenya. Torneu-ho a provar d&apos;aquí a poc.</translation>
     </message>
     <message>
         <source>Unable to check password expiration or account access. Please authenticate again.</source>
-        <translation type="unfinished"/>
+        <translation>No es pot comprovar la caducitat de la contrasenya ni l&apos;accés al compte. Si us plau, torneu a autenticar-vos.</translation>
     </message>
     <message>
         <source>The password cannot be empty or contain a line break.</source>
