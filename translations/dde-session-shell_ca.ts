@@ -364,19 +364,19 @@
     </message>
     <message>
         <source>Checking password expiration...</source>
-        <translation type="unfinished"/>
+        <translation>Es comprova la caducitat de la contrasenya...</translation>
     </message>
     <message>
         <source>Please enter the old password.</source>
-        <translation type="unfinished"/>
+        <translation>Si us plau, escriviu la contrasenya antiga.</translation>
     </message>
     <message>
         <source>Please enter the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Si us plau, escriviu la contrasenya nova.</translation>
     </message>
     <message>
         <source>Confirm the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Confirmeu la contrasenya nova.</translation>
     </message>
     <message>
         <source>Changing password...</source>
