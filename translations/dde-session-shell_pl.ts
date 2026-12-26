@@ -364,54 +364,54 @@
     </message>
     <message>
         <source>Checking password expiration...</source>
-        <translation type="unfinished"/>
+        <translation>Sprawdzanie terminu ważności hasła...</translation>
     </message>
     <message>
         <source>Please enter the old password.</source>
-        <translation type="unfinished"/>
+        <translation>Wpisz stare hasło.</translation>
     </message>
     <message>
         <source>Please enter the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Wpisz nowe hasło.</translation>
     </message>
     <message>
         <source>Confirm the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Potwierdź nowe hasło.</translation>
     </message>
     <message>
         <source>Changing password...</source>
-        <translation type="unfinished"/>
+        <translation>Zmienianie hasła...</translation>
     </message>
 </context>
 <context>
     <name>LockPasswordChangeWidget</name>
     <message>
         <source>Please enter the old password.</source>
-        <translation type="unfinished"/>
+        <translation>Wpisz stare hasło.</translation>
     </message>
     <message>
         <source>Please enter the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Wpisz nowe hasło.</translation>
     </message>
     <message>
         <source>Confirm the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Potwierdź nowe hasło.</translation>
     </message>
     <message>
         <source>Password Hint(optional)</source>
-        <translation type="unfinished"/>
+        <translation>Wskazówka do hasła (Opcjonalne)</translation>
     </message>
     <message>
         <source>Cancel</source>
-        <translation type="unfinished"/>
+        <translation>Anuluj</translation>
     </message>
     <message>
         <source>Save</source>
-        <translation type="unfinished"/>
+        <translation>Zapisz</translation>
     </message>
     <message>
         <source>Unlock</source>
-        <translation type="unfinished"/>
+        <translation>Odblokuj</translation>
     </message>
     <message>
         <source>Checking password expiration...</source>
