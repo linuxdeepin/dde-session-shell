@@ -478,7 +478,7 @@
     </message>
     <message>
         <source>Unable to verify the current account for password change.</source>
-        <translation type="unfinished"/>
+        <translation>Nie można zweryfikować wybranego konta w celu zmiany hasła.</translation>
     </message>
 </context>
 <context>
