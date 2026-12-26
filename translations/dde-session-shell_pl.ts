@@ -219,7 +219,7 @@
     </message>
     <message>
         <source>Password expired, please change</source>
-        <translation>Hasło wygasło, prosimy o jego zmianę</translation>
+        <translation>Hasło wygasło, prosimy o jego zmianę.</translation>
     </message>
     <message>
         <source>Your password has expired. Please contact the administrator to change it</source>
@@ -427,19 +427,19 @@
     </message>
     <message>
         <source>Password must have at least %1 characters</source>
-        <translation type="unfinished"/>
+        <translation>Hasło musi zawierać co najmniej %1 znaków</translation>
     </message>
     <message>
         <source>Password must be no more than %1 characters</source>
-        <translation type="unfinished"/>
+        <translation>Hasło nie może przekraczać %1 znaków</translation>
     </message>
     <message>
         <source>Use English letters, numbers, half-width symbols and spaces for the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Hasło powinno składać się z liter, cyfr, spacji i znaków specjalnych.</translation>
     </message>
     <message>
         <source>The password should differ from the username</source>
-        <translation type="unfinished"/>
+        <translation>Hasło powinno różnić się od nazwy użytkownika</translation>
     </message>
     <message>
         <source>Password must contain at least %1 types of characters</source>
