@@ -328,11 +328,11 @@
     </message>
     <message>
         <source>A password expiration check is still running. Please try again shortly.</source>
-        <translation type="unfinished"/>
+        <translation>Trwa weryfikacja wygaśnięcia hasła. Spróbuj ponownie za chwilę.</translation>
     </message>
     <message>
         <source>Unable to check password expiration or account access. Please authenticate again.</source>
-        <translation type="unfinished"/>
+        <translation>Nie można sprawdzić daty wygaśnięcia hasła i uprawnień konta. Prosimy o ponowne uwierzytelnienie.</translation>
     </message>
     <message>
         <source>The password cannot be empty or contain a line break.</source>
