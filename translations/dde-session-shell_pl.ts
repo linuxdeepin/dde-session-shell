@@ -284,7 +284,7 @@
     </message>
     <message>
         <source>Session sign-out timed out. Please retry.</source>
-        <translation type="unfinished"/>
+        <translation>Upłynął czas oczekiwania wylogowywania sesji. Spróbuj ponownie.</translation>
     </message>
 </context>
 <context>
@@ -320,11 +320,11 @@
     <name>LockPasswordChange</name>
     <message>
         <source>Password change timed out. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>Upłynął czas oczekiwania na zmianę hasła. Spróbuj ponownie.</translation>
     </message>
     <message>
         <source>Unable to check password expiration. Please authenticate again.</source>
-        <translation type="unfinished"/>
+        <translation>Nie można sprawdzić daty wygaśnięcia hasła. Prosimy o ponowne uwierzytelnienie.</translation>
     </message>
     <message>
         <source>A password expiration check is still running. Please try again shortly.</source>
