@@ -328,7 +328,7 @@
     </message>
     <message>
         <source>A password expiration check is still running. Please try again shortly.</source>
-        <translation>Trwa weryfikacja wygaśnięcia hasła. Spróbuj ponownie za chwilę.</translation>
+        <translation>Trwa weryfikacja terminu ważności hasła. Spróbuj ponownie za chwilę.</translation>
     </message>
     <message>
         <source>Unable to check password expiration or account access. Please authenticate again.</source>
