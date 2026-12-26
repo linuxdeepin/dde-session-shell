@@ -219,7 +219,7 @@
     </message>
     <message>
         <source>Password expired, please change</source>
-        <translation>Hasło wygasło, proszę zmień je</translation>
+        <translation>Hasło wygasło, prosimy o jego zmianę</translation>
     </message>
     <message>
         <source>Your password has expired. Please contact the administrator to change it</source>
@@ -415,15 +415,15 @@
     </message>
     <message>
         <source>Checking password expiration...</source>
-        <translation type="unfinished"/>
+        <translation>Sprawdzanie terminu ważności hasła...</translation>
     </message>
     <message>
         <source>Changing password...</source>
-        <translation type="unfinished"/>
+        <translation>Zmienianie hasła...</translation>
     </message>
     <message>
         <source>Password expired. Please change it.</source>
-        <translation type="unfinished"/>
+        <translation>Hasło wygasło, prosimy o jego zmianę.</translation>
     </message>
     <message>
         <source>Password must have at least %1 characters</source>
