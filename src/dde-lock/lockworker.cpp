@@ -50,6 +50,15 @@ LockWorker::LockWorker(SessionBaseModel *const model, QObject *parent)
     , m_kglobalaccelInter(nullptr)
     , m_kwinInter(nullptr)
 {
+    // Some X servers advertise DPMS 1.2 but reject SelectInput. Only check
+    // display power while this lock controller has a fingerprint request.
+    m_displayTimer.setInterval(500);
+    connect(&m_displayTimer, &QTimer::timeout, this, &LockWorker::refreshFingerprint);
+    m_fingerprintRetry.setSingleShot(true);
+    connect(&m_fingerprintRetry, &QTimer::timeout, this, [this] {
+        startAuthentication(m_account, AT_Fingerprint);
+    });
+    connect(m_model, &SessionBaseModel::blackModeChanged, this, &LockWorker::refreshFingerprint);
     initConnections();
     initData();
     initConfiguration();
@@ -88,12 +97,15 @@ LockWorker::LockWorker(SessionBaseModel *const model, QObject *parent)
         emit m_model->lockPasswordChangeInputsCleared();
     });
     connect(m_model, &SessionBaseModel::prepareForSleep, this, [this](bool sleeping) {
+        m_sleeping = sleeping;
+        refreshFingerprint();
         if (sleeping && m_passwordChange->isActive()) {
             m_model->setLockPasswordChangeRequiresAuthentication(true);
             m_passwordChange->restartAtCurrentPassword();
         }
     });
     connect(m_model, &SessionBaseModel::HibernateModeChanged, this, [this](bool sleeping) {
+        refreshFingerprint();
         if (sleeping && m_passwordChange->isActive()) {
             m_model->setLockPasswordChangeRequiresAuthentication(true);
             m_passwordChange->restartAtCurrentPassword();
@@ -356,6 +368,9 @@ void LockWorker::initConnections()
         m_model->setCurrentContentType(SessionBaseModel::LockContent);
 
         if (isSleep) {
+            // Gate starts before making a previously hidden lock visible.
+            m_sleeping = true;
+            refreshFingerprint();
             checkSystemWakeupTimer->start();
             m_wakeUpAuthTimer->stop();
             doSuspendTime = QDateTime::currentDateTime();
@@ -558,6 +573,13 @@ void LockWorker::onAuthStateChanged(const int type, const int state, const QStri
     if (!m_sessionActive || m_passwordChange->isActive() || m_passwordChangeUITransition) {
         return;
     }
+    if (type == AT_Fingerprint) {
+        // Ending just this factor must not tear down the password controller.
+        if (m_fingerprint == Fingerprint::Paused && state == AS_Cancel)
+            return;
+        if (state == AS_Success || state == AS_Locked || state == AS_Timeout || state == AS_Error || state == AS_Exception)
+            clearFingerprint();
+    }
     if (state == AS_Failure || state == AS_Cancel || state == AS_Error || state == AS_Timeout || state == AS_Locked) {
         m_passwordChangeToken.clear();
     }
@@ -610,9 +632,7 @@ void LockWorker::onAuthStateChanged(const int type, const int state, const QStri
                 endAuthentication(m_account, AuthType(type));
                 if (!m_model->currentUser()->limitsInfo(type).locked
                         && type != AT_Face && type != AT_Iris) {
-                    QTimer::singleShot(50, this, [this, type] {
-                        startAuthentication(m_account, AuthType(type));
-                    });
+                    retryAuthentication(AuthType(type));
                 }
                 QTimer::singleShot(50, this, [this, type, state, message] {
                     if (!m_passwordChange->isActive() && !m_passwordChangeUITransition) {
@@ -678,9 +698,7 @@ void LockWorker::onAuthStateChanged(const int type, const int state, const QStri
                 endAuthentication(m_account, AuthType(type));
                 // 人脸和虹膜需要手动重新开启验证
                 if (!m_model->currentUser()->limitsInfo(type).locked && type != AT_Face && type != AT_Iris) {
-                    QTimer::singleShot(50, this, [this, type] {
-                        startAuthentication(m_account, AuthType(type));
-                    });
+                    retryAuthentication(AuthType(type));
                 }
             }
             break;
@@ -1020,8 +1038,56 @@ void LockWorker::createAuthentication(const QString &account)
 void LockWorker::destroyAuthentication(const QString &account)
 {
     qCInfo(DDE_SHELL) << "Destroy authentication, account:" << account;
+    clearFingerprint();
     m_authFramework->DestroyAuthenticate();
     m_authFramework->DestroyAuthController(account);
+}
+
+void LockWorker::clearFingerprint()
+{
+    m_displayTimer.stop();
+    m_fingerprintRetry.stop();
+    m_fingerprint = Fingerprint::Idle;
+}
+
+void LockWorker::retryAuthentication(AuthType type)
+{
+    // An explicit End or a controller change must cancel a queued retry.
+    if (type == AT_Fingerprint) {
+        m_fingerprintRetry.start(50);
+    } else {
+        QTimer::singleShot(50, this, [this, type] { startAuthentication(m_account, type); });
+    }
+}
+
+bool LockWorker::fingerprintScreenOn()
+{
+    if (m_sleeping || m_model->isHibernateMode() || m_model->isBlackMode()) {
+        m_displayTimer.stop();
+        return false;
+    }
+
+    const auto on = displayPowerOn();
+    if (on.has_value() && !m_displayTimer.isActive())
+        m_displayTimer.start();
+    return on.value_or(true);
+}
+
+void LockWorker::refreshFingerprint()
+{
+    if (m_fingerprint != Fingerprint::Idle)
+        setFingerprintScreenOn(fingerprintScreenOn());
+}
+
+void LockWorker::setFingerprintScreenOn(bool on)
+{
+    if (!on && m_fingerprint == Fingerprint::Running) {
+        // Keep the UI's request, but release only the reader, not the session.
+        m_fingerprint = Fingerprint::Paused;
+        m_authFramework->EndAuthentication(m_account, AT_Fingerprint);
+    } else if (on && m_fingerprint == Fingerprint::Paused) {
+        startAuthentication(m_account, AT_Fingerprint);
+    }
 }
 
 /**
@@ -1031,7 +1097,7 @@ void LockWorker::destroyAuthentication(const QString &account)
  * @param authType  认证类型（可传入一种或多种）
  * @param timeout   设定超时时间（默认 -1）
  */
-void LockWorker::startAuthentication(const QString &account, const AuthFlags authType)
+void LockWorker::startAuthentication(const QString &account, AuthFlags authType)
 {
     if (!m_sessionActive) {
         return;
@@ -1043,7 +1109,21 @@ void LockWorker::startAuthentication(const QString &account, const AuthFlags aut
     qCInfo(DDE_SHELL) << "Start authentication, account:" << account << ", auth types:" << authType;
     switch (m_model->getAuthProperty().FrameworkState) {
     case Available:
-        m_authFramework->StartAuthentication(account, authType, -1);
+        if (authType & AT_Fingerprint) {
+            const auto user = m_model->currentUser();
+            if (m_fingerprint == Fingerprint::Running || account != m_account || !m_model->visible()
+                || !user || user->name() != account || user->limitsInfo(AT_Fingerprint).locked
+                || !m_authFramework->authSessionExist(account)) {
+                authType &= ~AT_Fingerprint;
+            } else {
+                m_fingerprintRetry.stop();
+                m_fingerprint = fingerprintScreenOn() ? Fingerprint::Running : Fingerprint::Paused;
+                if (m_fingerprint == Fingerprint::Paused)
+                    authType &= ~AT_Fingerprint;
+            }
+        }
+        if (authType != AT_None)
+            m_authFramework->StartAuthentication(account, authType, -1);
         break;
     default:
         m_authFramework->CreateAuthenticate(account);
@@ -1086,6 +1166,8 @@ void LockWorker::sendTokenToAuth(const QString &account, const AuthType authType
  */
 void LockWorker::endAuthentication(const QString &account, const AuthFlags authType)
 {
+    if (authType & AT_Fingerprint)
+        clearFingerprint();
     qCInfo(DDE_SHELL) << "End authentication, account:" << account << ", auth type:" << authType;
     switch (m_model->getAuthProperty().FrameworkState) {
     case Available:

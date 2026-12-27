@@ -270,6 +270,7 @@ set(LOCK_SRCS
     src/app/dde-lock.cpp
     src/dde-lock/lockframe.cpp
     src/dde-lock/lockworker.cpp
+    src/dde-lock/displaypower.cpp
     src/dde-lock/updateworker.cpp
     src/dde-lock/securityloaderhelper.cpp
     src/dde-lock/dbus/dbuslockagent.cpp

@@ -14,6 +14,8 @@
 #include "userinfo.h"
 
 #include <QObject>
+#include <QTimer>
+#include <optional>
 
 #ifndef ENABLE_DSS_SNIPE
 #include <com_deepin_daemon_accounts.h>
@@ -75,6 +77,12 @@ public slots:
     void setLocked(const bool locked);
 
 private:
+    static std::optional<bool> displayPowerOn();
+    bool fingerprintScreenOn();
+    void refreshFingerprint();
+    void setFingerprintScreenOn(bool on);
+    void clearFingerprint();
+    void retryAuthentication(AuthType type);
     void initConnections();
     void initData();
     void initConfiguration();
@@ -98,6 +106,11 @@ private:
     bool m_authenticating;
     bool m_isThumbAuth;
     bool m_sessionActive = true;
+    enum class Fingerprint { Idle, Running, Paused };
+    Fingerprint m_fingerprint = Fingerprint::Idle;
+    bool m_sleeping = false;
+    QTimer m_displayTimer;
+    QTimer m_fingerprintRetry;
     LockPasswordChange *m_passwordChange;
     bool m_forcePasswordChange = false;
     bool m_passwordChangePassed = false;
