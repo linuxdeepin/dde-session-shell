@@ -286,6 +286,12 @@ widgets:
   source_file: src/session-widgets/userpanel.cpp
   class_name: UserPanel
   line: 48
+- variable: m_avatar
+  type: UserAvatar *
+  object_name: Avatar_4
+  source_file: src/widgets/activesessionwidgets.cpp
+  class_name: ActiveSessionConfirmWidget
+  line: 52
 - variable: m_virtualKBBtn
   type: FloatingButton *
   object_name: VirtualKeyboardBtn
@@ -448,5 +454,11 @@ widgets:
   source_file: src/widgets/userbutton.cpp
   class_name: UserButton
   line: 75
+- variable: resetBtn
+  type: DPushButton *
+  object_name: ResetBtn
+  source_file: src/session-widgets/auth_module.cpp
+  class_name: AuthModule
+  line: 266
 qml_elements: []
 transient_elements: []

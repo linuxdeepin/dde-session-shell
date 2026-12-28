@@ -263,6 +263,7 @@ void AuthModule::showResetPasswordMessage()
     }
     m_resetPasswordFloatingMessage->setIcon(QIcon("://misc/images/dss_warning.svg"));
     auto *resetBtn = new DPushButton(tr("Reset Password"));
+    resetBtn->setObjectName("ResetBtn");
     {
         DPalette dp = DPaletteHelper::instance()->palette(resetBtn);
         dp.setColor(DPalette::Light, Qt::white);
