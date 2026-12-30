@@ -1,3 +1,10 @@
+dde-session-shell (6.3.3) unstable; urgency=medium
+
+  * chore: add OBS workflows config from snipe repo
+  * chore: add call-verify-group-version workflow from snipe
+
+ -- Fangxun Zhao <zhaofangxun@uniontech.com>  Wed, 30 Dec 2026 15:36:32 +0800
+
 dde-session-shell (6.3.2) unstable; urgency=medium
 
   * fix: harden D-Bus auth and process execution security
