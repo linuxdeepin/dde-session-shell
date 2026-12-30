@@ -319,13 +319,26 @@ void GreeterWorker::initConnections()
             qCWarning(DDE_SHELL) << "Avoid set invalid user from lockservice";
             return;
         }
+        if (m_model->currentUser() && *m_model->currentUser() == *user_ptr && m_account == user_ptr->name()) {
+            return;
+        }
 
         m_resetSessionTimer->stop();
         m_model->updateCurrentUser(user_ptr);
         const QString &account = user_ptr->name();
         if (user_ptr.get()->isNoPasswordLogin()) {
-            emit m_model->authTypeChanged(AT_None);
+            if (m_account != account) {
+                endAuthentication(m_account, AT_All);
+                m_model->updateAuthState(AT_All, AS_Cancel, "Cancel");
+                destroyAuthentication(m_account);
+            }
+            m_model->setAuthType(AT_None);
             m_account = account;
+        } else if (m_account != account) {
+            endAuthentication(m_account, AT_All);
+            m_model->updateAuthState(AT_All, AS_Cancel, "Cancel");
+            destroyAuthentication(m_account);
+            createAuthentication(account);
         }
         QTimer::singleShot(100, this, [this] {
             m_model->setCurrentModeState(SessionBaseModel::ModeStatus::PasswordMode);
@@ -630,7 +643,6 @@ void GreeterWorker::switchToUser(std::shared_ptr<User> user)
         m_model->setAuthType(AT_None);
     }
 
-    setCurrentUser(user);
     // 点已登录的用户，两种情况：
     // 走 if（直接切会话）：登录界面在本地，目标用户的会话也在本地，直接切换到该用户会话。
     // 走 else（留在登录界面输密码）：
@@ -640,16 +652,20 @@ void GreeterWorker::switchToUser(std::shared_ptr<User> user)
     if (user->isLogin()
         && !SessionConflict::isCurrentSessionRemote(m_login1Inter)
         && !SessionConflict::hasActiveSessionConflict(m_login1Inter, user->name())) { // switch to user Xorg
+        setCurrentUser(user);
         QProcess::startDetached("dde-switchtogreeter", QStringList() << user->name());
     } else {
         m_model->updateAuthState(AT_All, AS_Cancel, "Cancel");
         destroyAuthentication(m_account);
+        // 先同步账号，updateCurrentUser 触发的 LockService 回播可直接命中已同步保护
+        m_account = user->name();
         m_model->updateCurrentUser(user);
         if (!user->isNoPasswordLogin()) {
             createAuthentication(user->name());
         } else {
             m_model->setAuthType(AT_None);
         }
+        setCurrentUser(user);
 #ifndef ENABLE_DSS_SNIPE
         m_soundPlayerInter->PrepareShutdownSound(static_cast<int>(m_model->currentUser()->uid()));
 #else
