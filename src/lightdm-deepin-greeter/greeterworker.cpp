@@ -274,13 +274,14 @@ void GreeterWorker::initConnections()
     });
     connect(m_login1Inter, &DBusLogin1Manager::SessionRemoved, this, [this] {
         qCInfo(DDE_SHELL) << "DBus login1 manager session removed";
-        auto currentUser = m_model->currentUser();
+        const bool userChanged = m_model->updateCurrentUser(m_lockInter->CurrentUser());
+        const auto currentUser = m_model->currentUser();
         if (!currentUser) {
             qWarning() << "Current user is nullptr";
             return;
         }
 
-        if (m_model->updateCurrentUser(m_lockInter->CurrentUser())) {
+        if (userChanged) {
             m_model->updateAuthState(AT_All, AS_Cancel, "Cancel");
             destroyAuthentication(m_account);
             if (!currentUser->isNoPasswordLogin()) {
