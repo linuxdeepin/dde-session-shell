@@ -283,8 +283,11 @@ void GreeterWorker::initConnections()
         if (m_model->updateCurrentUser(m_lockInter->CurrentUser())) {
             m_model->updateAuthState(AT_All, AS_Cancel, "Cancel");
             destroyAuthentication(m_account);
-            if (!currentUser->isNoPasswordLogin()) {
-                createAuthentication(currentUser->name());
+            // updateCurrentUser 已将 currentUser 更新为注销后应显示的用户，
+            // 需用更新后的用户判断免密状态，否则用旧用户错误创建密码认证框
+            auto updatedUser = m_model->currentUser();
+            if (!updatedUser->isNoPasswordLogin()) {
+                createAuthentication(updatedUser->name());
             } else {
                 m_model->setAuthType(AT_None);
             }
