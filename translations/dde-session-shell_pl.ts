@@ -535,7 +535,7 @@
     </message>
     <message>
         <source>Switch system</source>
-        <translation>System przełączników</translation>
+        <translation>Przełącz system</translation>
     </message>
     <message>
         <source>Update and Shut Down</source>
