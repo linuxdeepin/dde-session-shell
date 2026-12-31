@@ -3,19 +3,19 @@
     <name>ActiveSessionConfirmWidget</name>
     <message>
         <source>Confirm Login</source>
-        <translation type="unfinished"/>
+        <translation>Confirmar início de sessão</translation>
     </message>
     <message>
         <source>Cancel</source>
-        <translation type="unfinished"/>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <source>This account is already logged in elsewhere. Continuing will force logout the existing session. Proceed with login?</source>
-        <translation type="unfinished"/>
+        <translation>Esta conta já tem sessão iniciada noutro local. Continuar irá forçar o término da sessão existente. Pretende iniciar sessão?</translation>
     </message>
     <message>
         <source>Two remote users are already signed in, which is the maximum allowed. Wait for a remote user to sign out, then try again.</source>
-        <translation type="unfinished"/>
+        <translation>Já existem dois utilizadores remotos com sessão iniciada, o que corresponde ao máximo permitido. Aguarde que um utilizador remoto termine sessão e tente novamente.</translation>
     </message>
 </context>
 <context>
@@ -30,7 +30,7 @@
     </message>
     <message numerus="yes">
         <source>Verification failed, %n chances left</source>
-        <translation type="unfinished"><numerusform>Falha ao verificar, %n tentativa restante</numerusform><numerusform></numerusform><numerusform>Falha ao verificar, %n tentativas restantes</numerusform></translation>
+        <translation><numerusform>Falha ao verificar, %n tentativa restante</numerusform><numerusform>Falha ao verificar, %n tentativas restantes</numerusform><numerusform>Falha ao verificar, %n tentativas restantes</numerusform></translation>
     </message>
     <message>
         <source>Verification failed, only one chance left</source>
@@ -241,27 +241,27 @@
     <name>GreeterPasswordChange</name>
     <message>
         <source>Password change failed. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>Falha ao alterar a palavra-passe. Por favor, tente novamente.</translation>
     </message>
     <message>
         <source>Password cannot be empty</source>
-        <translation type="unfinished"/>
+        <translation>A palavra-passe não pode estar vazia</translation>
     </message>
     <message>
         <source>The two password inputs are inconsistent.</source>
-        <translation type="unfinished"/>
+        <translation>As duas palavras-passe introduzidas não coincidem.</translation>
     </message>
     <message>
         <source>New password must differ from the current password</source>
-        <translation type="unfinished"/>
+        <translation>A nova palavra-passe deve ser diferente da palavra-passe atual</translation>
     </message>
     <message>
         <source>Use English letters, numbers, half-width symbols and spaces for the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Utilize letras em inglês, números, símbolos de meia largura e espaços para a nova palavra-passe.</translation>
     </message>
     <message>
         <source>The hint is visible to all users. Do not include the password here.</source>
-        <translation type="unfinished"/>
+        <translation>A dica é visível para todos os utilizadores. Não inclua aqui a palavra-passe.</translation>
     </message>
 </context>
 <context>
@@ -276,15 +276,15 @@
     </message>
     <message>
         <source>Password change failed. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>Falha ao alterar a palavra-passe. Por favor, tente novamente.</translation>
     </message>
     <message>
         <source>Failed to sign out other sessions</source>
-        <translation type="unfinished"/>
+        <translation>Falha ao terminar outras sessões</translation>
     </message>
     <message>
         <source>Session sign-out timed out. Please retry.</source>
-        <translation type="unfinished"/>
+        <translation>O tempo de espera para terminar a sessão expirou. Por favor, tente novamente.</translation>
     </message>
 </context>
 <context>
@@ -320,150 +320,150 @@
     <name>LockPasswordChange</name>
     <message>
         <source>Password change timed out. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>O tempo de espera para alterar a palavra-passe expirou. Por favor, tente novamente.</translation>
     </message>
     <message>
         <source>Unable to check password expiration. Please authenticate again.</source>
-        <translation type="unfinished"/>
+        <translation>Não foi possível verificar a expiração da palavra-passe. Por favor, autentique-se novamente.</translation>
     </message>
     <message>
         <source>A password expiration check is still running. Please try again shortly.</source>
-        <translation type="unfinished"/>
+        <translation>Ainda está em curso uma verificação de expiração da palavra-passe. Por favor, tente novamente dentro de momentos.</translation>
     </message>
     <message>
         <source>Unable to check password expiration or account access. Please authenticate again.</source>
-        <translation type="unfinished"/>
+        <translation>Não foi possível verificar a expiração da palavra-passe ou o acesso à conta. Por favor, autentique-se novamente.</translation>
     </message>
     <message>
         <source>The password cannot be empty or contain a line break.</source>
-        <translation type="unfinished"/>
+        <translation>A palavra-passe não pode estar vazia nem conter uma quebra de linha.</translation>
     </message>
     <message>
         <source>The two password inputs are inconsistent.</source>
-        <translation type="unfinished"/>
+        <translation>As duas palavras-passe introduzidas não coincidem.</translation>
     </message>
     <message>
         <source>The hint is visible to all users. Do not include the password here.</source>
-        <translation type="unfinished"/>
+        <translation>A dica é visível para todos os utilizadores. Não inclua aqui a palavra-passe.</translation>
     </message>
     <message>
         <source>Use English letters, numbers, half-width symbols and spaces for the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Utilize letras em inglês, números, símbolos de meia largura e espaços para a nova palavra-passe.</translation>
     </message>
     <message>
         <source>New password must differ from the current password</source>
-        <translation type="unfinished"/>
+        <translation>A nova palavra-passe deve ser diferente da palavra-passe atual</translation>
     </message>
     <message>
         <source>Password change failed. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>Falha ao alterar a palavra-passe. Por favor, tente novamente.</translation>
     </message>
     <message>
         <source>Unable to run the password change process. Please try again.</source>
-        <translation type="unfinished"/>
+        <translation>Não foi possível executar o processo de alteração da palavra-passe. Por favor, tente novamente.</translation>
     </message>
     <message>
         <source>Checking password expiration...</source>
-        <translation type="unfinished"/>
+        <translation>A verificar a expiração da palavra-passe...</translation>
     </message>
     <message>
         <source>Please enter the old password.</source>
-        <translation type="unfinished"/>
+        <translation>Por favor, introduza a palavra-passe antiga.</translation>
     </message>
     <message>
         <source>Please enter the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Por favor, introduza a nova palavra-passe.</translation>
     </message>
     <message>
         <source>Confirm the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Confirme a nova palavra-passe.</translation>
     </message>
     <message>
         <source>Changing password...</source>
-        <translation type="unfinished"/>
+        <translation>A alterar a palavra-passe...</translation>
     </message>
 </context>
 <context>
     <name>LockPasswordChangeWidget</name>
     <message>
         <source>Please enter the old password.</source>
-        <translation type="unfinished"/>
+        <translation>Por favor, introduza a palavra-passe antiga.</translation>
     </message>
     <message>
         <source>Please enter the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Por favor, introduza a nova palavra-passe.</translation>
     </message>
     <message>
         <source>Confirm the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Confirme a nova palavra-passe.</translation>
     </message>
     <message>
         <source>Password Hint(optional)</source>
-        <translation type="unfinished"/>
+        <translation>Dica de palavra-passe (opcional)</translation>
     </message>
     <message>
         <source>Cancel</source>
-        <translation type="unfinished"/>
+        <translation>Cancelar</translation>
     </message>
     <message>
         <source>Save</source>
-        <translation type="unfinished"/>
+        <translation>Guardar</translation>
     </message>
     <message>
         <source>Unlock</source>
-        <translation type="unfinished"/>
+        <translation>Desbloquear</translation>
     </message>
     <message>
         <source>Checking password expiration...</source>
-        <translation type="unfinished"/>
+        <translation>A verificar a expiração da palavra-passe...</translation>
     </message>
     <message>
         <source>Changing password...</source>
-        <translation type="unfinished"/>
+        <translation>A alterar a palavra-passe...</translation>
     </message>
     <message>
         <source>Password expired. Please change it.</source>
-        <translation type="unfinished"/>
+        <translation>A palavra-passe expirou. Por favor, altere-a.</translation>
     </message>
     <message>
         <source>Password must have at least %1 characters</source>
-        <translation type="unfinished"/>
+        <translation>A palavra-passe deve ter pelo menos %1 caracteres</translation>
     </message>
     <message>
         <source>Password must be no more than %1 characters</source>
-        <translation type="unfinished"/>
+        <translation>A palavra-passe não deve ter mais de %1 caracteres</translation>
     </message>
     <message>
         <source>Use English letters, numbers, half-width symbols and spaces for the new password.</source>
-        <translation type="unfinished"/>
+        <translation>Utilize letras em inglês, números, símbolos de meia largura e espaços para a nova palavra-passe.</translation>
     </message>
     <message>
         <source>The password should differ from the username</source>
-        <translation type="unfinished"/>
+        <translation>A palavra-passe deve ser diferente do nome de utilizador</translation>
     </message>
     <message>
         <source>Password must contain at least %1 types of characters</source>
-        <translation type="unfinished"/>
+        <translation>A palavra-passe deve conter pelo menos %1 tipos de caracteres</translation>
     </message>
     <message>
         <source>Password does not meet the local password rules.</source>
-        <translation type="unfinished"/>
+        <translation>A palavra-passe não cumpre as regras locais de palavra-passe.</translation>
     </message>
     <message>
         <source>Password cannot be empty</source>
-        <translation type="unfinished"/>
+        <translation>A palavra-passe não pode estar vazia</translation>
     </message>
     <message>
         <source>The two password inputs are inconsistent.</source>
-        <translation type="unfinished"/>
+        <translation>As duas palavras-passe introduzidas não coincidem.</translation>
     </message>
     <message>
         <source>New password must differ from the current password</source>
-        <translation type="unfinished"/>
+        <translation>A nova palavra-passe deve ser diferente da palavra-passe atual</translation>
     </message>
     <message>
         <source>The hint is visible to all users. Do not include the password here.</source>
-        <translation type="unfinished"/>
+        <translation>A dica é visível para todos os utilizadores. Não inclua aqui a palavra-passe.</translation>
     </message>
 </context>
 <context>
@@ -478,7 +478,7 @@
     </message>
     <message>
         <source>Unable to verify the current account for password change.</source>
-        <translation type="unfinished"/>
+        <translation>Não foi possível verificar a conta atual para alterar a palavra-passe.</translation>
     </message>
 </context>
 <context>
@@ -718,15 +718,15 @@
     <name>AuthModule</name>
     <message>
         <source>Reset Password</source>
-        <translation type="unfinished"/>
+        <translation>Repor palavra-passe</translation>
     </message>
     <message>
         <source>Security Questions</source>
-        <translation type="unfinished"/>
+        <translation>Perguntas de segurança</translation>
     </message>
     <message>
         <source>Forgot password?</source>
-        <translation type="unfinished"/>
+        <translation>Esqueceu-se da palavra-passe?</translation>
     </message>
 </context>
 </TS>
